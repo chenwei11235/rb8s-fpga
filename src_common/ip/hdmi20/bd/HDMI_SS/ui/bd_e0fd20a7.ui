@@ -1,0 +1,142 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.408772",
+   "Default View_TopLeft":"-790,-91",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
+#  -string -flagsOSRD
+preplace port IIC -pg 1 -lvl 4 -x 1550 -y 50 -defaultsOSRD
+preplace port TX_AUDIO_IN -pg 1 -lvl 0 -x -140 -y 360 -defaultsOSRD
+preplace port RX_AUDIO_OUT -pg 1 -lvl 4 -x 1550 -y 470 -defaultsOSRD
+preplace port RX_DDC -pg 1 -lvl 4 -x 1550 -y 490 -defaultsOSRD
+preplace port RX_VIDEO_OUT -pg 1 -lvl 4 -x 1550 -y 510 -defaultsOSRD
+preplace port TX_DDC -pg 1 -lvl 4 -x 1550 -y 910 -defaultsOSRD
+preplace port TX_VIDEO_IN -pg 1 -lvl 0 -x -140 -y 380 -defaultsOSRD
+preplace port M_AXI_REG_GRP -pg 1 -lvl 4 -x 1550 -y 130 -defaultsOSRD
+preplace port dbg_uart -pg 1 -lvl 4 -x 1550 -y 150 -defaultsOSRD
+preplace port port-id_oTX_TMDS_CLK_P -pg 1 -lvl 4 -x 1550 -y 560 -defaultsOSRD
+preplace port port-id_oTX_TMDS_CLK_N -pg 1 -lvl 4 -x 1550 -y 600 -defaultsOSRD
+preplace port port-id_oRX_VIDEO_CLK -pg 1 -lvl 4 -x 1550 -y 930 -defaultsOSRD
+preplace port port-id_acr_valid -pg 1 -lvl 0 -x -140 -y 470 -defaultsOSRD
+preplace port port-id_iTX_HPD -pg 1 -lvl 0 -x -140 -y 490 -defaultsOSRD
+preplace port port-id_iRX_VID_AXIS_CLK -pg 1 -lvl 0 -x -140 -y 960 -defaultsOSRD
+preplace port port-id_iTX_REFCLK_RDY -pg 1 -lvl 0 -x -140 -y 610 -defaultsOSRD
+preplace port port-id_oTX_VIDEO_CLK -pg 1 -lvl 4 -x 1550 -y 1030 -defaultsOSRD
+preplace port port-id_oTX_SS_LOCKED -pg 1 -lvl 4 -x 1550 -y 1010 -defaultsOSRD
+preplace port port-id_iCPU_RST -pg 1 -lvl 0 -x -140 -y 110 -defaultsOSRD
+preplace port port-id_iCABLE_DET -pg 1 -lvl 0 -x -140 -y -30 -defaultsOSRD
+preplace port port-id_iTX_FID -pg 1 -lvl 0 -x -140 -y 530 -defaultsOSRD
+preplace port port-id_oRX_FID -pg 1 -lvl 4 -x 1550 -y 540 -defaultsOSRD
+preplace port port-id_iRX_VID_RST_N -pg 1 -lvl 0 -x -140 -y 270 -defaultsOSRD
+preplace port port-id_iTX_VID_RST_N -pg 1 -lvl 0 -x -140 -y 590 -defaultsOSRD
+preplace port port-id_iTX_VID_AXIS_CLK -pg 1 -lvl 0 -x -140 -y 570 -defaultsOSRD
+preplace port port-id_iDRU_CLK_IN_P -pg 1 -lvl 0 -x -140 -y 190 -defaultsOSRD
+preplace port port-id_iDRU_CLK_IN_N -pg 1 -lvl 0 -x -140 -y 210 -defaultsOSRD
+preplace port port-id_iRX_MGTREFCLK0_P -pg 1 -lvl 0 -x -140 -y 630 -defaultsOSRD
+preplace port port-id_iRX_MGTREFCLK0_N -pg 1 -lvl 0 -x -140 -y 650 -defaultsOSRD
+preplace port port-id_iTX_MGTREFCLK1_P -pg 1 -lvl 0 -x -140 -y 670 -defaultsOSRD
+preplace port port-id_iTX_MGTREFCLK1_N -pg 1 -lvl 0 -x -140 -y 690 -defaultsOSRD
+preplace port port-id_oRX_TMDS_CLK_P -pg 1 -lvl 4 -x 1550 -y 950 -defaultsOSRD
+preplace port port-id_oRX_TMDS_CLK_N -pg 1 -lvl 4 -x 1550 -y 640 -defaultsOSRD
+preplace port port-id_oRX_TMDS_CLK -pg 1 -lvl 4 -x 1550 -y 620 -defaultsOSRD
+preplace port port-id_iTX_AUDIO_AXIS_CLK -pg 1 -lvl 0 -x -140 -y 430 -defaultsOSRD
+preplace port port-id_iRX_AUDIO_AXIS_CLK -pg 1 -lvl 0 -x -140 -y -70 -defaultsOSRD
+preplace port port-id_iTX_AUDIO_AXIS_RSTN -pg 1 -lvl 0 -x -140 -y 450 -defaultsOSRD
+preplace port port-id_iRX_AUDIO_AXIS_RSTN -pg 1 -lvl 0 -x -140 -y -10 -defaultsOSRD
+preplace port port-id_oTX_TMDS_CLK -pg 1 -lvl 4 -x 1550 -y 970 -defaultsOSRD
+preplace port port-id_oAXI_CLK_OUT -pg 1 -lvl 4 -x 1550 -y 990 -defaultsOSRD
+preplace port port-id_iCLK_IN -pg 1 -lvl 0 -x -140 -y -50 -defaultsOSRD
+preplace port port-id_iDCM_LOCKED -pg 1 -lvl 0 -x -140 -y 130 -defaultsOSRD
+preplace portBus oTX_TMDS_OUT_N -pg 1 -lvl 4 -x 1550 -y 660 -defaultsOSRD
+preplace portBus iRX_TMDS_IN_N -pg 1 -lvl 0 -x -140 -y 730 -defaultsOSRD
+preplace portBus oTX_TMDS_OUT_P -pg 1 -lvl 4 -x 1550 -y 680 -defaultsOSRD
+preplace portBus iRX_TMDS_IN_P -pg 1 -lvl 0 -x -140 -y 710 -defaultsOSRD
+preplace portBus oRX_HPD_OUT -pg 1 -lvl 4 -x 1550 -y 580 -defaultsOSRD
+preplace portBus acr_cts -pg 1 -lvl 0 -x -140 -y 510 -defaultsOSRD
+preplace portBus acr_n -pg 1 -lvl 0 -x -140 -y 550 -defaultsOSRD
+preplace portBus oSI5324_RST_N -pg 1 -lvl 4 -x 1550 -y 290 -defaultsOSRD
+preplace portBus iREG_IRQ -pg 1 -lvl 0 -x -140 -y 10 -defaultsOSRD
+preplace inst microblaze_ss -pg 1 -lvl 2 -x 770 -y 120 -defaultsOSRD
+preplace inst gtnorthrefclk_buf -pg 1 -lvl 1 -x 250 -y 200 -defaultsOSRD
+preplace inst v_hdmi_rx_ss_0 -pg 1 -lvl 3 -x 1300 -y 550 -defaultsOSRD
+preplace inst v_hdmi_tx_ss_0 -pg 1 -lvl 1 -x 250 -y 500 -defaultsOSRD
+preplace inst vid_phy_controller_0 -pg 1 -lvl 2 -x 770 -y 640 -defaultsOSRD
+preplace netloc vid_phy_controller_0_phy_txn_out 1 2 2 1040J 740 1490J
+preplace netloc vid_phy_controller_0_tx_tmds_clk_p 1 2 2 1100J 760 1480J
+preplace netloc phy_rxn_in_1 1 0 2 -120J 740 480J
+preplace netloc vid_phy_controller_0_tx_tmds_clk_n 1 2 2 1050J 790 1510J
+preplace netloc vid_phy_controller_0_phy_txp_out 1 2 2 NJ 750 1520J
+preplace netloc phy_rxp_in_1 1 0 2 -110J 750 510J
+preplace netloc vid_phy_controller_0_rx_video_clk 1 2 2 1150 930 NJ
+preplace netloc vid_phy_controller_0_rxoutclk 1 1 2 550 930 1080
+preplace netloc vid_phy_controller_0_txoutclk 1 0 3 50 810 520 940 970
+preplace netloc In0_1 1 1 2 540 -40 990
+preplace netloc In1_1 1 1 1 420 100n
+preplace netloc v_hdmi_rx_ss_0_hpd 1 3 1 1470J 580n
+preplace netloc acr_cts_1 1 0 1 0J 510n
+preplace netloc acr_n_1 1 0 1 -20J 540n
+preplace netloc acr_valid_1 1 0 1 10J 470n
+preplace netloc hpd_1_1 1 0 1 -10J 490n
+preplace netloc v_hdmi_rx_ss_0_irq 1 1 3 540 960 NJ 960 1450
+preplace netloc s_axis_video_aclk_2 1 0 3 NJ 960 450J 950 960J
+preplace netloc iTX_REGCLK_RDY 1 0 2 -80J 780 470J
+preplace netloc vid_phy_controller_0_tx_video_clk 1 0 4 60 980 NJ 980 1010 980 1490J
+preplace netloc v_hdmi_tx_ss_0_locked 1 1 3 420J 1010 NJ 1010 NJ
+preplace netloc iCPU_RST_1 1 0 2 NJ 110 460J
+preplace netloc Net 1 0 4 70 790 500 920 1030 290 NJ
+preplace netloc cable_detect_1 1 0 3 NJ -30 NJ -30 1140J
+preplace netloc fid_1 1 0 1 -30J 530n
+preplace netloc v_hdmi_rx_ss_0_fid 1 3 1 1460J 540n
+preplace netloc s_axis_video_aresetn_1 1 0 3 NJ 270 NJ 270 1110J
+preplace netloc s_axis_video_aresetn_2 1 0 1 -50 590n
+preplace netloc In3_1 1 0 2 NJ 10 480J
+preplace netloc s_axis_video_aclk_1 1 0 1 -40J 570n
+preplace netloc gtnorthrefclk_buf_dru_gt_o 1 1 1 480 190n
+preplace netloc gtnorthrefclk_buf_dru_gt_odiv2 1 1 1 460 210n
+preplace netloc iDRU_CLK_IN_1 1 0 1 NJ 190
+preplace netloc clk_in_n_1 1 0 1 NJ 210
+preplace netloc iRX_MGTREFCLK0_P_1 1 0 2 -60J 730 430J
+preplace netloc iRX_MGTREFCLK0_N_1 1 0 2 -70J 720 440J
+preplace netloc iTX_MGTREFCLK1_P_1 1 0 2 -90J 770 490J
+preplace netloc iTX_MGTREFCLK1_N_1 1 0 2 -100J 760 500J
+preplace netloc vid_phy_controller_0_rx_tmds_clk_p 1 2 2 1000J 950 NJ
+preplace netloc vid_phy_controller_0_rx_tmds_clk_n 1 2 2 1020J 780 1530J
+preplace netloc vid_phy_controller_0_rx_tmds_clk 1 2 2 1090J 770 1500J
+preplace netloc s_axis_audio_aclk_1 1 0 1 30J 430n
+preplace netloc s_axis_audio_aclk_2 1 0 3 30J -60 NJ -60 1150J
+preplace netloc s_axis_audio_aresetn_1 1 0 1 20J 450n
+preplace netloc s_axis_audio_aresetn_2 1 0 3 40J -50 NJ -50 1120J
+preplace netloc vid_phy_controller_0_tx_tmds_clk 1 2 2 1070J 970 NJ
+preplace netloc microblaze_ss_clk_out1 1 0 4 40 800 530 970 1060 990 NJ
+preplace netloc iCLK_IN_1 1 0 2 30J -40 500J
+preplace netloc dcm_locked_1 1 0 2 NJ 130 450J
+preplace netloc vid_phy_controller_0_vid_phy_rx_axi4s_ch0 1 2 1 1050 420n
+preplace netloc vid_phy_controller_0_vid_phy_rx_axi4s_ch1 1 2 1 1070 440n
+preplace netloc vid_phy_controller_0_vid_phy_rx_axi4s_ch2 1 2 1 1080 460n
+preplace netloc vid_phy_controller_0_vid_phy_status_sb_rx 1 2 1 1100 500n
+preplace netloc v_hdmi_tx_ss_0_LINK_DATA0_OUT 1 1 1 N 450
+preplace netloc v_hdmi_tx_ss_0_LINK_DATA1_OUT 1 1 1 N 470
+preplace netloc v_hdmi_tx_ss_0_LINK_DATA2_OUT 1 1 1 N 490
+preplace netloc vid_phy_controller_0_vid_phy_status_sb_tx 1 0 3 70 -20 NJ -20 970
+preplace netloc microblaze_ss_M03_AXI 1 1 2 550 -10 960
+preplace netloc microblaze_ss_M02_AXI 1 2 1 1130 90n
+preplace netloc microblaze_ss_M04_AXI 1 0 3 50 -70 NJ -70 980
+preplace netloc microblaze_ss_IIC 1 2 2 NJ 50 NJ
+preplace netloc AUDIO_IN_1 1 0 1 NJ 360
+preplace netloc v_hdmi_rx_ss_0_AUDIO_OUT 1 3 1 NJ 470
+preplace netloc v_hdmi_rx_ss_0_DDC_OUT 1 3 1 NJ 490
+preplace netloc v_hdmi_rx_ss_0_VIDEO_OUT 1 3 1 NJ 510
+preplace netloc v_hdmi_tx_ss_0_DDC_OUT 1 1 3 450J 910 NJ 910 NJ
+preplace netloc VIDEO_IN_1 1 0 1 40J 380n
+preplace netloc microblaze_ss_M05_AXI 1 2 2 NJ 130 NJ
+preplace netloc microblaze_ss_UART 1 2 2 NJ 150 NJ
+levelinfo -pg 1 -140 250 770 1300 1550
+pagesize -pg 1 -db -bbox -sgen -360 -90 1760 1050
+"
+}
+{
+   "da_axi4_cnt":"9",
+   "da_board_cnt":"8",
+   "da_bram_cntlr_cnt":"2",
+   "da_mb_cnt":"1"
+}

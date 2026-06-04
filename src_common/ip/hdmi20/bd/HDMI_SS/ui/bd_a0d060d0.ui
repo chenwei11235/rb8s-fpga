@@ -1,0 +1,24 @@
+{
+   guistr: "# # String gsaved with Nlview 6.6.5b  2016-09-06 bk=1.3687 VDI=39 GEI=35 GUI=JA:1.6
+#  -string -flagsOSRD
+preplace port LMB_Clk -pg 1 -y 60 -defaultsOSRD
+preplace port ILMB -pg 1 -y 190 -defaultsOSRD
+preplace port DLMB -pg 1 -y 40 -defaultsOSRD
+preplace port SYS_Rst -pg 1 -y 80 -defaultsOSRD
+preplace inst ilmb_bram_if_cntlr -pg 1 -lvl 2 -y 200 -defaultsOSRD
+preplace inst blk_mem_gen_0 -pg 1 -lvl 3 -y 140 -defaultsOSRD
+preplace inst dlmb_bram_if_cntlr -pg 1 -lvl 2 -y 80 -defaultsOSRD
+preplace inst ilmb_v10 -pg 1 -lvl 1 -y 210 -defaultsOSRD
+preplace inst dlmb_v10 -pg 1 -lvl 1 -y 60 -defaultsOSRD
+preplace netloc microblaze_0_dlmb 1 0 1 NJ
+preplace netloc dlmb_bram_if_cntlr_BRAM_PORT 1 2 1 720
+preplace netloc SYS_Rst_1 1 0 2 -60 130 520
+preplace netloc ilmb_bram_if_cntlr_BRAM_PORT 1 2 1 720
+preplace netloc microblaze_0_ilmb_bus 1 1 1 530
+preplace netloc microblaze_0_Clk 1 0 2 -50 140 510
+preplace netloc microblaze_0_ilmb 1 0 1 NJ
+preplace netloc microblaze_0_dlmb_bus 1 1 1 N
+levelinfo -pg 1 -80 410 621 821 920 -top -220 -bot 510
+",
+}
+0

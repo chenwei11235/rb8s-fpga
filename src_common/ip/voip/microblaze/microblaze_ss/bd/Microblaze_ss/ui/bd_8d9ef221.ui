@@ -1,0 +1,52 @@
+{
+   guistr: "# # String gsaved with Nlview 6.6.5b  2016-09-06 bk=1.3687 VDI=39 GEI=35 GUI=JA:1.6
+#  -string -flagsOSRD
+preplace port iDCM_LOCKED -pg 1 -y 660 -defaultsOSRD
+preplace port iCLK_100M -pg 1 -y 90 -defaultsOSRD
+preplace port UART -pg 1 -y 430 -defaultsOSRD
+preplace port USER_AXI -pg 1 -y 190 -defaultsOSRD
+preplace port BRAM_PORT_USER -pg 1 -y 710 -defaultsOSRD
+preplace port iRESET_N -pg 1 -y 600 -defaultsOSRD
+preplace portBus iIRQ -pg 1 -y 320 -defaultsOSRD
+preplace inst microblaze_0_axi_periph -pg 1 -lvl 5 -y 182 -defaultsOSRD
+preplace inst axi_timer_0 -pg 1 -lvl 6 -y 290 -defaultsOSRD
+preplace inst microblaze_0_xlconcat -pg 1 -lvl 2 -y 330 -defaultsOSRD
+preplace inst mdm_1 -pg 1 -lvl 3 -y 490 -defaultsOSRD
+preplace inst microblaze_0_axi_intc -pg 1 -lvl 3 -y 310 -defaultsOSRD
+preplace inst axi_uartlite_0 -pg 1 -lvl 6 -y 440 -defaultsOSRD
+preplace inst microblaze_0 -pg 1 -lvl 4 -y 500 -defaultsOSRD
+preplace inst rst_clk_wiz_1_100M -pg 1 -lvl 2 -y 620 -defaultsOSRD
+preplace inst microblaze_0_local_memory -pg 1 -lvl 5 -y 512 -defaultsOSRD
+preplace netloc microblaze_0_axi_periph_M04_AXI 1 2 4 670 420 NJ 420 NJ 420 1730
+preplace netloc axi_uartlite_0_interrupt 1 1 6 60J 720 NJ 720 NJ 720 NJ 720 NJ 720 2000
+preplace netloc microblaze_0_intr 1 2 1 630
+preplace netloc microblaze_0_Clk 1 0 6 N 90 50 410 650 410 950 410 1420 410 1760
+preplace netloc microblaze_0_axi_periph_M03_AXI 1 5 1 1740
+preplace netloc microblaze_0_intc_axi 1 2 4 630 -10 NJ -10 NJ -10 1730
+preplace netloc microblaze_0_interrupt 1 3 1 960
+preplace netloc dcm_locked_1 1 0 2 NJ 660 N
+preplace netloc microblaze_0_ilmb_1 1 4 1 1410
+preplace netloc mdm_1_Interrupt 1 1 3 80J 530 630J 560 930
+preplace netloc BRAM_PORTB_1 1 0 5 NJ 710 NJ 710 NJ 710 NJ 710 1450J
+preplace netloc microblaze_0_axi_dp 1 4 1 1380
+preplace netloc rst_clk_wiz_1_100M_interconnect_aresetn 1 2 3 NJ 640 NJ 640 1400
+preplace netloc rst_clk_wiz_1_100M_bus_struct_reset 1 2 3 NJ 600 NJ 600 1440
+preplace netloc microblaze_0_axi_periph_M01_AXI 1 5 2 NJ 162 2010J
+preplace netloc rst_clk_wiz_1_100M_peripheral_aresetn 1 2 4 640 660 NJ 660 1430 660 1770
+preplace netloc rst_clk_wiz_1_100M_mb_reset 1 2 2 660 580 950J
+preplace netloc axi_uartlite_0_UART 1 6 1 NJ
+preplace netloc reset_rtl_0_1 1 0 2 NJ 600 N
+preplace netloc microblaze_0_axi_periph_M02_AXI 1 5 1 1750
+preplace netloc microblaze_0_dlmb_1 1 4 1 1390
+preplace netloc microblaze_0_debug 1 3 1 940
+preplace netloc mdm_1_debug_sys_rst 1 1 3 80J 740 NJ 740 920
+preplace netloc axi_timer_0_interrupt 1 1 6 70J 730 NJ 730 NJ 730 NJ 730 NJ 730 2010
+preplace netloc In1_1 1 0 2 NJ 320 N
+levelinfo -pg 1 -10 30 470 800 1170 1610 1890 2030 -top -160 -bot 1680
+",
+}
+{
+   da_axi4_cnt: "1",
+   da_board_cnt: "4",
+   da_mb_cnt: "2",
+}

@@ -1,0 +1,3805 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x10133770111DD945",
+      "device": "xcku060-ffva1156-2-e",
+      "name": "HDMI_SS",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2022.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "microblaze_ss": {
+        "microblaze_0_local_memory": {
+          "dlmb_bram_if_cntlr": "",
+          "dlmb_v10": "",
+          "ilmb_bram_if_cntlr": "",
+          "ilmb_v10": "",
+          "blk_mem_gen_0": ""
+        },
+        "axi_iic_0": "",
+        "axi_uartlite_0": "",
+        "mdm_0": "",
+        "microblaze_0": "",
+        "microblaze_0_axi_intc": "",
+        "microblaze_0_xlconcat": "",
+        "proc_sys_reset_0": "",
+        "microblaze_0_axi_periph": {
+          "xbar": "",
+          "s00_couplers": {},
+          "m00_couplers": {},
+          "m01_couplers": {},
+          "m02_couplers": {},
+          "m03_couplers": {},
+          "m04_couplers": {},
+          "m05_couplers": {},
+          "m06_couplers": {},
+          "m07_couplers": {}
+        }
+      },
+      "gtnorthrefclk_buf": {
+        "util_ds_buf_0": "",
+        "util_ds_buf_1": "",
+        "const_vcc": ""
+      },
+      "v_hdmi_rx_ss_0": "",
+      "v_hdmi_tx_ss_0": "",
+      "vid_phy_controller_0": ""
+    },
+    "interface_ports": {
+      "IIC": {
+        "mode": "Master",
+        "vlnv_bus_definition": "xilinx.com:interface:iic:1.0",
+        "vlnv": "xilinx.com:interface:iic_rtl:1.0",
+        "port_maps": {
+          "SCL_I": {
+            "physical_name": "IIC_scl_i",
+            "direction": "I"
+          },
+          "SCL_O": {
+            "physical_name": "IIC_scl_o",
+            "direction": "O"
+          },
+          "SCL_T": {
+            "physical_name": "IIC_scl_t",
+            "direction": "O"
+          },
+          "SDA_I": {
+            "physical_name": "IIC_sda_i",
+            "direction": "I"
+          },
+          "SDA_O": {
+            "physical_name": "IIC_sda_o",
+            "direction": "O"
+          },
+          "SDA_T": {
+            "physical_name": "IIC_sda_t",
+            "direction": "O"
+          }
+        }
+      },
+      "TX_AUDIO_IN": {
+        "mode": "Slave",
+        "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+        "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "HDMI_SS_iAUDIO_ACLK_IN",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "49152000"
+          },
+          "HAS_TKEEP": {
+            "value": "0"
+          },
+          "HAS_TLAST": {
+            "value": "0"
+          },
+          "HAS_TREADY": {
+            "value": "1"
+          },
+          "HAS_TSTRB": {
+            "value": "0"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "LAYERED_METADATA": {
+            "value": "undef"
+          },
+          "PHASE": {
+            "value": "0.000",
+            "value_src": "default"
+          },
+          "TDATA_NUM_BYTES": {
+            "value": "4"
+          },
+          "TDEST_WIDTH": {
+            "value": "0"
+          },
+          "TID_WIDTH": {
+            "value": "3"
+          },
+          "TUSER_WIDTH": {
+            "value": "0"
+          }
+        },
+        "port_maps": {
+          "TDATA": {
+            "physical_name": "TX_AUDIO_IN_tdata",
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "TID": {
+            "physical_name": "TX_AUDIO_IN_tid",
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "TREADY": {
+            "physical_name": "TX_AUDIO_IN_tready",
+            "direction": "O"
+          },
+          "TVALID": {
+            "physical_name": "TX_AUDIO_IN_tvalid",
+            "direction": "I"
+          }
+        }
+      },
+      "RX_AUDIO_OUT": {
+        "mode": "Master",
+        "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+        "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "HDMI_SS_iAUDIO_ACLK_IN",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "150000000"
+          },
+          "HAS_TKEEP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "HAS_TLAST": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "HAS_TREADY": {
+            "value": "1",
+            "value_src": "default"
+          },
+          "HAS_TSTRB": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "LAYERED_METADATA": {
+            "value": "undef",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.000",
+            "value_src": "default"
+          },
+          "TDATA_NUM_BYTES": {
+            "value": "4",
+            "value_src": "default"
+          },
+          "TDEST_WIDTH": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "TID_WIDTH": {
+            "value": "8",
+            "value_src": "default"
+          },
+          "TUSER_WIDTH": {
+            "value": "0",
+            "value_src": "default"
+          }
+        },
+        "port_maps": {
+          "TDATA": {
+            "physical_name": "RX_AUDIO_OUT_tdata",
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "TID": {
+            "physical_name": "RX_AUDIO_OUT_tid",
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "TREADY": {
+            "physical_name": "RX_AUDIO_OUT_tready",
+            "direction": "I"
+          },
+          "TVALID": {
+            "physical_name": "RX_AUDIO_OUT_tvalid",
+            "direction": "O"
+          }
+        }
+      },
+      "RX_DDC": {
+        "mode": "Master",
+        "vlnv_bus_definition": "xilinx.com:interface:iic:1.0",
+        "vlnv": "xilinx.com:interface:iic_rtl:1.0",
+        "port_maps": {
+          "SCL_I": {
+            "physical_name": "RX_DDC_scl_i",
+            "direction": "I"
+          },
+          "SCL_O": {
+            "physical_name": "RX_DDC_scl_o",
+            "direction": "O"
+          },
+          "SCL_T": {
+            "physical_name": "RX_DDC_scl_t",
+            "direction": "O"
+          },
+          "SDA_I": {
+            "physical_name": "RX_DDC_sda_i",
+            "direction": "I"
+          },
+          "SDA_O": {
+            "physical_name": "RX_DDC_sda_o",
+            "direction": "O"
+          },
+          "SDA_T": {
+            "physical_name": "RX_DDC_sda_t",
+            "direction": "O"
+          }
+        }
+      },
+      "RX_VIDEO_OUT": {
+        "mode": "Master",
+        "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+        "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "HDMI_SS_iRX_VCLK",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "74250000"
+          },
+          "HAS_TKEEP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "HAS_TLAST": {
+            "value": "1",
+            "value_src": "default"
+          },
+          "HAS_TREADY": {
+            "value": "1",
+            "value_src": "default"
+          },
+          "HAS_TSTRB": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "LAYERED_METADATA": {
+            "value": [
+              "xilinx.com:interface:datatypes:1.0 {",
+              "TDATA {datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value xilinx.com:video:G_B_R_444:1.0} bitwidth {attribs {resolve_type automatic dependency {}",
+              "format long minimum {} maximum {}} value 36} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} array_type {name {attribs {resolve_type immediate",
+              "dependency {} format string minimum {} maximum {}} value rows} size {attribs {resolve_type generated dependency active_rows format long minimum {} maximum {}} value 1} stride {attribs {resolve_type",
+              "generated dependency active_rows_stride format long minimum {} maximum {}} value 40} datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}}",
+              "bitwidth {attribs {resolve_type automatic dependency {} format long minimum {} maximum {}} value 36} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value",
+              "0} array_type {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value cols} size {attribs {resolve_type generated dependency active_cols format long minimum {}",
+              "maximum {}} value 1} stride {attribs {resolve_type generated dependency active_cols_stride format long minimum {} maximum {}} value 40} datatype {name {attribs {resolve_type immediate dependency {}",
+              "format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type automatic dependency {} format long minimum {} maximum {}} value 36} bitoffset {attribs {resolve_type immediate",
+              "dependency {} format long minimum {} maximum {}} value 0} struct {field_G {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value G} enabled {attribs",
+              "{resolve_type immediate dependency {} format bool minimum {} maximum {}} value true} datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}}",
+              "bitwidth {attribs {resolve_type generated dependency video_data_width format long minimum {} maximum {}} value 12} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {}",
+              "maximum {}} value 0} integer {signed {attribs {resolve_type immediate dependency {} format bool minimum {} maximum {}} value true}}}} field_B {name {attribs {resolve_type immediate dependency {}",
+              "format string minimum {} maximum {}} value B} enabled {attribs {resolve_type generated dependency video_comp1_enabled format bool minimum {} maximum {}} value true} datatype {name {attribs",
+              "{resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type generated dependency video_data_width format long minimum {} maximum {}} value 12}",
+              "bitoffset {attribs {resolve_type generated dependency video_comp1_offset format long minimum {} maximum {}} value 12} integer {signed {attribs {resolve_type immediate dependency {} format bool minimum",
+              "{} maximum {}} value true}}}} field_R {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value R} enabled {attribs {resolve_type generated dependency",
+              "video_comp2_enabled format bool minimum {} maximum {}} value true} datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs",
+              "{resolve_type generated dependency video_data_width format long minimum {} maximum {}} value 12} bitoffset {attribs {resolve_type generated dependency video_comp2_offset format long minimum {} maximum",
+              "{}} value 24} integer {signed {attribs {resolve_type immediate dependency {} format bool minimum {} maximum {}} value true}}}}}}}}}}} TDATA_WIDTH 40",
+              "}"
+            ],
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.000",
+            "value_src": "default"
+          },
+          "TDATA_NUM_BYTES": {
+            "value": "9",
+            "value_src": "default"
+          },
+          "TDEST_WIDTH": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "TID_WIDTH": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "TUSER_WIDTH": {
+            "value": "1",
+            "value_src": "default"
+          }
+        },
+        "port_maps": {
+          "TDATA": {
+            "physical_name": "RX_VIDEO_OUT_tdata",
+            "direction": "O",
+            "left": "71",
+            "right": "0"
+          },
+          "TLAST": {
+            "physical_name": "RX_VIDEO_OUT_tlast",
+            "direction": "O"
+          },
+          "TREADY": {
+            "physical_name": "RX_VIDEO_OUT_tready",
+            "direction": "I"
+          },
+          "TUSER": {
+            "physical_name": "RX_VIDEO_OUT_tuser",
+            "direction": "O"
+          },
+          "TVALID": {
+            "physical_name": "RX_VIDEO_OUT_tvalid",
+            "direction": "O"
+          }
+        }
+      },
+      "TX_DDC": {
+        "mode": "Master",
+        "vlnv_bus_definition": "xilinx.com:interface:iic:1.0",
+        "vlnv": "xilinx.com:interface:iic_rtl:1.0",
+        "port_maps": {
+          "SCL_I": {
+            "physical_name": "TX_DDC_scl_i",
+            "direction": "I"
+          },
+          "SCL_O": {
+            "physical_name": "TX_DDC_scl_o",
+            "direction": "O"
+          },
+          "SCL_T": {
+            "physical_name": "TX_DDC_scl_t",
+            "direction": "O"
+          },
+          "SDA_I": {
+            "physical_name": "TX_DDC_sda_i",
+            "direction": "I"
+          },
+          "SDA_O": {
+            "physical_name": "TX_DDC_sda_o",
+            "direction": "O"
+          },
+          "SDA_T": {
+            "physical_name": "TX_DDC_sda_t",
+            "direction": "O"
+          }
+        }
+      },
+      "TX_VIDEO_IN": {
+        "mode": "Slave",
+        "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+        "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "HDMI_SS_vid_phy_controller_0_0_tx_video_clk",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "297000000",
+            "value_src": "default"
+          },
+          "HAS_TKEEP": {
+            "value": "0"
+          },
+          "HAS_TLAST": {
+            "value": "1"
+          },
+          "HAS_TREADY": {
+            "value": "1"
+          },
+          "HAS_TSTRB": {
+            "value": "0"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "LAYERED_METADATA": {
+            "value": "undef"
+          },
+          "PHASE": {
+            "value": "0.000",
+            "value_src": "default"
+          },
+          "TDATA_NUM_BYTES": {
+            "value": "9"
+          },
+          "TDEST_WIDTH": {
+            "value": "0"
+          },
+          "TID_WIDTH": {
+            "value": "0"
+          },
+          "TUSER_WIDTH": {
+            "value": "1"
+          }
+        },
+        "port_maps": {
+          "TDATA": {
+            "physical_name": "TX_VIDEO_IN_tdata",
+            "direction": "I",
+            "left": "71",
+            "right": "0"
+          },
+          "TLAST": {
+            "physical_name": "TX_VIDEO_IN_tlast",
+            "direction": "I"
+          },
+          "TREADY": {
+            "physical_name": "TX_VIDEO_IN_tready",
+            "direction": "O"
+          },
+          "TUSER": {
+            "physical_name": "TX_VIDEO_IN_tuser",
+            "direction": "I"
+          },
+          "TVALID": {
+            "physical_name": "TX_VIDEO_IN_tvalid",
+            "direction": "I"
+          }
+        }
+      },
+      "M_AXI_REG_GRP": {
+        "mode": "Master",
+        "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+        "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+        "parameters": {
+          "ADDR_WIDTH": {
+            "value": "32"
+          },
+          "ARUSER_WIDTH": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "AWUSER_WIDTH": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "BUSER_WIDTH": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "CLK_DOMAIN": {
+            "value": "HDMI_SS_iCPU_CLK_IN",
+            "value_src": "default_prop"
+          },
+          "DATA_WIDTH": {
+            "value": "32"
+          },
+          "FREQ_HZ": {
+            "value": "100000000",
+            "value_src": "default"
+          },
+          "HAS_BRESP": {
+            "value": "1",
+            "value_src": "default"
+          },
+          "HAS_BURST": {
+            "value": "0"
+          },
+          "HAS_CACHE": {
+            "value": "0"
+          },
+          "HAS_LOCK": {
+            "value": "0"
+          },
+          "HAS_PROT": {
+            "value": "1",
+            "value_src": "default"
+          },
+          "HAS_QOS": {
+            "value": "0"
+          },
+          "HAS_REGION": {
+            "value": "0"
+          },
+          "HAS_RRESP": {
+            "value": "1",
+            "value_src": "default"
+          },
+          "HAS_WSTRB": {
+            "value": "1",
+            "value_src": "default"
+          },
+          "ID_WIDTH": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "MAX_BURST_LENGTH": {
+            "value": "1",
+            "value_src": "default"
+          },
+          "NUM_READ_OUTSTANDING": {
+            "value": "2"
+          },
+          "NUM_READ_THREADS": {
+            "value": "1",
+            "value_src": "default"
+          },
+          "NUM_WRITE_OUTSTANDING": {
+            "value": "2"
+          },
+          "NUM_WRITE_THREADS": {
+            "value": "1",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.000",
+            "value_src": "default_prop"
+          },
+          "PROTOCOL": {
+            "value": "AXI4LITE"
+          },
+          "READ_WRITE_MODE": {
+            "value": "READ_WRITE",
+            "value_src": "default"
+          },
+          "RUSER_BITS_PER_BYTE": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "RUSER_WIDTH": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "SUPPORTS_NARROW_BURST": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "WUSER_BITS_PER_BYTE": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "WUSER_WIDTH": {
+            "value": "0",
+            "value_src": "default"
+          }
+        },
+        "memory_map_ref": "M_AXI_REG_GRP",
+        "port_maps": {
+          "AWADDR": {
+            "physical_name": "M_AXI_REG_GRP_awaddr",
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "AWPROT": {
+            "physical_name": "M_AXI_REG_GRP_awprot",
+            "direction": "O",
+            "left": "2",
+            "right": "0"
+          },
+          "AWVALID": {
+            "physical_name": "M_AXI_REG_GRP_awvalid",
+            "direction": "O",
+            "left": "0",
+            "right": "0"
+          },
+          "AWREADY": {
+            "physical_name": "M_AXI_REG_GRP_awready",
+            "direction": "I",
+            "left": "0",
+            "right": "0"
+          },
+          "WDATA": {
+            "physical_name": "M_AXI_REG_GRP_wdata",
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "WSTRB": {
+            "physical_name": "M_AXI_REG_GRP_wstrb",
+            "direction": "O",
+            "left": "3",
+            "right": "0"
+          },
+          "WVALID": {
+            "physical_name": "M_AXI_REG_GRP_wvalid",
+            "direction": "O",
+            "left": "0",
+            "right": "0"
+          },
+          "WREADY": {
+            "physical_name": "M_AXI_REG_GRP_wready",
+            "direction": "I",
+            "left": "0",
+            "right": "0"
+          },
+          "BRESP": {
+            "physical_name": "M_AXI_REG_GRP_bresp",
+            "direction": "I",
+            "left": "1",
+            "right": "0"
+          },
+          "BVALID": {
+            "physical_name": "M_AXI_REG_GRP_bvalid",
+            "direction": "I",
+            "left": "0",
+            "right": "0"
+          },
+          "BREADY": {
+            "physical_name": "M_AXI_REG_GRP_bready",
+            "direction": "O",
+            "left": "0",
+            "right": "0"
+          },
+          "ARADDR": {
+            "physical_name": "M_AXI_REG_GRP_araddr",
+            "direction": "O",
+            "left": "31",
+            "right": "0"
+          },
+          "ARPROT": {
+            "physical_name": "M_AXI_REG_GRP_arprot",
+            "direction": "O",
+            "left": "2",
+            "right": "0"
+          },
+          "ARVALID": {
+            "physical_name": "M_AXI_REG_GRP_arvalid",
+            "direction": "O",
+            "left": "0",
+            "right": "0"
+          },
+          "ARREADY": {
+            "physical_name": "M_AXI_REG_GRP_arready",
+            "direction": "I",
+            "left": "0",
+            "right": "0"
+          },
+          "RDATA": {
+            "physical_name": "M_AXI_REG_GRP_rdata",
+            "direction": "I",
+            "left": "31",
+            "right": "0"
+          },
+          "RRESP": {
+            "physical_name": "M_AXI_REG_GRP_rresp",
+            "direction": "I",
+            "left": "1",
+            "right": "0"
+          },
+          "RVALID": {
+            "physical_name": "M_AXI_REG_GRP_rvalid",
+            "direction": "I",
+            "left": "0",
+            "right": "0"
+          },
+          "RREADY": {
+            "physical_name": "M_AXI_REG_GRP_rready",
+            "direction": "O",
+            "left": "0",
+            "right": "0"
+          }
+        }
+      },
+      "dbg_uart": {
+        "mode": "Master",
+        "vlnv_bus_definition": "xilinx.com:interface:uart:1.0",
+        "vlnv": "xilinx.com:interface:uart_rtl:1.0",
+        "port_maps": {
+          "RxD": {
+            "physical_name": "dbg_uart_rxd",
+            "direction": "I"
+          },
+          "TxD": {
+            "physical_name": "dbg_uart_txd",
+            "direction": "O"
+          }
+        }
+      }
+    },
+    "ports": {
+      "oTX_TMDS_OUT_N": {
+        "direction": "O",
+        "left": "2",
+        "right": "0"
+      },
+      "oTX_TMDS_CLK_P": {
+        "direction": "O",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "HDMI_SS_vid_phy_controller_0_0_tx_tmds_clk_p",
+            "value_src": "default_prop"
+          },
+          "FREQ_HZ": {
+            "value": "100000000",
+            "value_src": "default_prop"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default_prop"
+          }
+        }
+      },
+      "iRX_TMDS_IN_N": {
+        "direction": "I",
+        "left": "2",
+        "right": "0"
+      },
+      "oTX_TMDS_CLK_N": {
+        "direction": "O",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "HDMI_SS_vid_phy_controller_0_0_tx_tmds_clk_n",
+            "value_src": "default_prop"
+          },
+          "FREQ_HZ": {
+            "value": "100000000",
+            "value_src": "default_prop"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default_prop"
+          }
+        }
+      },
+      "oTX_TMDS_OUT_P": {
+        "direction": "O",
+        "left": "2",
+        "right": "0"
+      },
+      "iRX_TMDS_IN_P": {
+        "direction": "I",
+        "left": "2",
+        "right": "0"
+      },
+      "oRX_VIDEO_CLK": {
+        "type": "clk",
+        "direction": "O",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "HDMI_SS_vid_phy_controller_0_0_rx_video_clk",
+            "value_src": "default_prop"
+          },
+          "FREQ_HZ": {
+            "value": "297000000",
+            "value_src": "default"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default_prop"
+          }
+        }
+      },
+      "oRX_HPD_OUT": {
+        "direction": "O",
+        "left": "0",
+        "right": "0"
+      },
+      "acr_cts": {
+        "direction": "I",
+        "left": "19",
+        "right": "0"
+      },
+      "acr_n": {
+        "direction": "I",
+        "left": "19",
+        "right": "0"
+      },
+      "acr_valid": {
+        "direction": "I"
+      },
+      "iTX_HPD": {
+        "direction": "I"
+      },
+      "iRX_VID_AXIS_CLK": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "ASSOCIATED_BUSIF": {
+            "value": "RX_VIDEO_OUT"
+          },
+          "ASSOCIATED_RESET": {
+            "value": "iRX_VID_RST_N",
+            "value_src": "default"
+          },
+          "CLK_DOMAIN": {
+            "value": "HDMI_SS_iRX_VCLK",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "74250000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.000",
+            "value_src": "default"
+          }
+        }
+      },
+      "iTX_REFCLK_RDY": {
+        "direction": "I"
+      },
+      "oTX_VIDEO_CLK": {
+        "direction": "O",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "HDMI_SS_vid_phy_controller_0_0_tx_video_clk",
+            "value_src": "default_prop"
+          },
+          "FREQ_HZ": {
+            "value": "297000000",
+            "value_src": "user_prop"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default_prop"
+          }
+        }
+      },
+      "oTX_SS_LOCKED": {
+        "direction": "O"
+      },
+      "iCPU_RST": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_HIGH"
+          }
+        }
+      },
+      "oSI5324_RST_N": {
+        "direction": "O",
+        "left": "0",
+        "right": "0",
+        "parameters": {
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "const_prop"
+          }
+        }
+      },
+      "iCABLE_DET": {
+        "direction": "I"
+      },
+      "iTX_FID": {
+        "direction": "I"
+      },
+      "oRX_FID": {
+        "direction": "O"
+      },
+      "iRX_VID_RST_N": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW"
+          }
+        }
+      },
+      "iTX_VID_RST_N": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "default"
+          }
+        }
+      },
+      "iREG_IRQ": {
+        "direction": "I",
+        "left": "0",
+        "right": "0"
+      },
+      "iTX_VID_AXIS_CLK": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "ASSOCIATED_BUSIF": {
+            "value": "TX_VIDEO_IN",
+            "value_src": "default"
+          },
+          "ASSOCIATED_RESET": {
+            "value": "iTX_VID_RST_N",
+            "value_src": "default"
+          },
+          "CLK_DOMAIN": {
+            "value": "HDMI_SS_vid_phy_controller_0_0_tx_video_clk"
+          },
+          "FREQ_HZ": {
+            "value": "297000000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.000",
+            "value_src": "default"
+          }
+        }
+      },
+      "iDRU_CLK_IN_P": {
+        "direction": "I"
+      },
+      "iDRU_CLK_IN_N": {
+        "direction": "I"
+      },
+      "iRX_MGTREFCLK0_P": {
+        "direction": "I"
+      },
+      "iRX_MGTREFCLK0_N": {
+        "direction": "I"
+      },
+      "iTX_MGTREFCLK1_P": {
+        "direction": "I"
+      },
+      "iTX_MGTREFCLK1_N": {
+        "direction": "I"
+      },
+      "oRX_TMDS_CLK_P": {
+        "direction": "O",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "HDMI_SS_vid_phy_controller_0_0_rx_tmds_clk_p",
+            "value_src": "default_prop"
+          },
+          "FREQ_HZ": {
+            "value": "100000000",
+            "value_src": "default_prop"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default_prop"
+          }
+        }
+      },
+      "oRX_TMDS_CLK_N": {
+        "direction": "O",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "HDMI_SS_vid_phy_controller_0_0_rx_tmds_clk_n",
+            "value_src": "default_prop"
+          },
+          "FREQ_HZ": {
+            "value": "100000000",
+            "value_src": "default_prop"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default_prop"
+          }
+        }
+      },
+      "oRX_TMDS_CLK": {
+        "type": "clk",
+        "direction": "O",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "HDMI_SS_vid_phy_controller_0_0_rx_tmds_clk",
+            "value_src": "default_prop"
+          },
+          "FREQ_HZ": {
+            "value": "297000000",
+            "value_src": "default"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default_prop"
+          }
+        }
+      },
+      "iTX_AUDIO_AXIS_CLK": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "ASSOCIATED_BUSIF": {
+            "value": "TX_AUDIO_IN",
+            "value_src": "default"
+          },
+          "ASSOCIATED_RESET": {
+            "value": "iTX_AUDIO_AXIS_RSTN",
+            "value_src": "default"
+          },
+          "CLK_DOMAIN": {
+            "value": "HDMI_SS_iAUDIO_ACLK_IN"
+          },
+          "FREQ_HZ": {
+            "value": "49152000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.000",
+            "value_src": "default"
+          }
+        }
+      },
+      "iRX_AUDIO_AXIS_CLK": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "ASSOCIATED_BUSIF": {
+            "value": "RX_AUDIO_OUT",
+            "value_src": "default"
+          },
+          "ASSOCIATED_RESET": {
+            "value": "iRX_AUDIO_AXIS_RSTN",
+            "value_src": "default"
+          },
+          "CLK_DOMAIN": {
+            "value": "HDMI_SS_iAUDIO_ACLK_IN"
+          },
+          "FREQ_HZ": {
+            "value": "150000000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.000",
+            "value_src": "default"
+          }
+        }
+      },
+      "iTX_AUDIO_AXIS_RSTN": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "default"
+          }
+        }
+      },
+      "iRX_AUDIO_AXIS_RSTN": {
+        "type": "rst",
+        "direction": "I",
+        "parameters": {
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "POLARITY": {
+            "value": "ACTIVE_LOW",
+            "value_src": "default"
+          }
+        }
+      },
+      "oTX_TMDS_CLK": {
+        "type": "clk",
+        "direction": "O",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "HDMI_SS_vid_phy_controller_0_0_tx_tmds_clk",
+            "value_src": "default_prop"
+          },
+          "FREQ_HZ": {
+            "value": "297000000",
+            "value_src": "default"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default_prop"
+          }
+        }
+      },
+      "oAXI_CLK_OUT": {
+        "type": "clk",
+        "direction": "O",
+        "parameters": {
+          "ASSOCIATED_BUSIF": {
+            "value": "M_AXI_REG_GRP"
+          },
+          "CLK_DOMAIN": {
+            "value": "HDMI_SS_iCPU_CLK_IN",
+            "value_src": "default_prop"
+          },
+          "FREQ_HZ": {
+            "value": "100000000",
+            "value_src": "default"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.000",
+            "value_src": "default_prop"
+          }
+        }
+      },
+      "iCLK_IN": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "ASSOCIATED_RESET": {
+            "value": "iCPU_RST",
+            "value_src": "default"
+          },
+          "CLK_DOMAIN": {
+            "value": "HDMI_SS_iCPU_CLK_IN",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "100000000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.000",
+            "value_src": "default"
+          }
+        }
+      },
+      "iDCM_LOCKED": {
+        "direction": "I"
+      }
+    },
+    "components": {
+      "microblaze_ss": {
+        "interface_ports": {
+          "IIC": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:iic:1.0",
+            "vlnv": "xilinx.com:interface:iic_rtl:1.0"
+          },
+          "M04_AXI": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+            "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+          },
+          "M02_AXI": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+            "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+          },
+          "M03_AXI": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+            "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+          },
+          "M05_AXI": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+            "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+          },
+          "UART": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:uart:1.0",
+            "vlnv": "xilinx.com:interface:uart_rtl:1.0"
+          }
+        },
+        "ports": {
+          "Clk": {
+            "type": "clk",
+            "direction": "I"
+          },
+          "In0": {
+            "direction": "I",
+            "left": "0",
+            "right": "0"
+          },
+          "In1": {
+            "direction": "I",
+            "left": "0",
+            "right": "0"
+          },
+          "In2": {
+            "direction": "I",
+            "left": "0",
+            "right": "0"
+          },
+          "In3": {
+            "direction": "I",
+            "left": "0",
+            "right": "0"
+          },
+          "iCPU_RST": {
+            "direction": "I"
+          },
+          "oPERIPH_RST": {
+            "direction": "O",
+            "left": "0",
+            "right": "0"
+          },
+          "oAXI_CLK_OUT": {
+            "type": "clk",
+            "direction": "O"
+          },
+          "iDCM_LOCKED": {
+            "direction": "I"
+          }
+        },
+        "components": {
+          "microblaze_0_local_memory": {
+            "interface_ports": {
+              "DLMB": {
+                "mode": "MirroredMaster",
+                "vlnv_bus_definition": "xilinx.com:interface:lmb:1.0",
+                "vlnv": "xilinx.com:interface:lmb_rtl:1.0"
+              },
+              "ILMB": {
+                "mode": "MirroredMaster",
+                "vlnv_bus_definition": "xilinx.com:interface:lmb:1.0",
+                "vlnv": "xilinx.com:interface:lmb_rtl:1.0"
+              }
+            },
+            "ports": {
+              "LMB_Clk": {
+                "type": "clk",
+                "direction": "I"
+              },
+              "SYS_Rst": {
+                "type": "rst",
+                "direction": "I"
+              }
+            },
+            "components": {
+              "dlmb_bram_if_cntlr": {
+                "vlnv": "xilinx.com:ip:lmb_bram_if_cntlr:4.0",
+                "xci_name": "HDMI_SS_dlmb_bram_if_cntlr_0",
+                "xci_path": "ip\\HDMI_SS_dlmb_bram_if_cntlr_0\\HDMI_SS_dlmb_bram_if_cntlr_0.xci",
+                "inst_hier_path": "microblaze_ss/microblaze_0_local_memory/dlmb_bram_if_cntlr",
+                "parameters": {
+                  "C_ECC": {
+                    "value": "0"
+                  }
+                }
+              },
+              "dlmb_v10": {
+                "vlnv": "xilinx.com:ip:lmb_v10:3.0",
+                "xci_name": "HDMI_SS_dlmb_v10_0",
+                "xci_path": "ip\\HDMI_SS_dlmb_v10_0\\HDMI_SS_dlmb_v10_0.xci",
+                "inst_hier_path": "microblaze_ss/microblaze_0_local_memory/dlmb_v10",
+                "interface_ports": {
+                  "LMB_M": {
+                    "vlnv": "xilinx.com:interface:lmb_rtl:1.0",
+                    "mode": "MirroredMaster",
+                    "bridges": [
+                      "LMB_Sl_0"
+                    ]
+                  }
+                }
+              },
+              "ilmb_bram_if_cntlr": {
+                "vlnv": "xilinx.com:ip:lmb_bram_if_cntlr:4.0",
+                "xci_name": "HDMI_SS_ilmb_bram_if_cntlr_0",
+                "xci_path": "ip\\HDMI_SS_ilmb_bram_if_cntlr_0\\HDMI_SS_ilmb_bram_if_cntlr_0.xci",
+                "inst_hier_path": "microblaze_ss/microblaze_0_local_memory/ilmb_bram_if_cntlr",
+                "parameters": {
+                  "C_ECC": {
+                    "value": "0"
+                  }
+                }
+              },
+              "ilmb_v10": {
+                "vlnv": "xilinx.com:ip:lmb_v10:3.0",
+                "xci_name": "HDMI_SS_ilmb_v10_0",
+                "xci_path": "ip\\HDMI_SS_ilmb_v10_0\\HDMI_SS_ilmb_v10_0.xci",
+                "inst_hier_path": "microblaze_ss/microblaze_0_local_memory/ilmb_v10",
+                "interface_ports": {
+                  "LMB_M": {
+                    "vlnv": "xilinx.com:interface:lmb_rtl:1.0",
+                    "mode": "MirroredMaster",
+                    "bridges": [
+                      "LMB_Sl_0"
+                    ]
+                  }
+                }
+              },
+              "blk_mem_gen_0": {
+                "vlnv": "xilinx.com:ip:blk_mem_gen:8.4",
+                "xci_name": "HDMI_SS_blk_mem_gen_0_2",
+                "xci_path": "ip\\HDMI_SS_blk_mem_gen_0_2\\HDMI_SS_blk_mem_gen_0_2.xci",
+                "inst_hier_path": "microblaze_ss/microblaze_0_local_memory/blk_mem_gen_0",
+                "parameters": {
+                  "EN_SAFETY_CKT": {
+                    "value": "false"
+                  },
+                  "Enable_32bit_Address": {
+                    "value": "true"
+                  },
+                  "Enable_B": {
+                    "value": "Use_ENB_Pin"
+                  },
+                  "Memory_Type": {
+                    "value": "True_Dual_Port_RAM"
+                  },
+                  "Port_B_Clock": {
+                    "value": "100"
+                  },
+                  "Port_B_Enable_Rate": {
+                    "value": "100"
+                  },
+                  "Port_B_Write_Rate": {
+                    "value": "50"
+                  },
+                  "Register_PortA_Output_of_Memory_Primitives": {
+                    "value": "false"
+                  },
+                  "Register_PortB_Output_of_Memory_Primitives": {
+                    "value": "false"
+                  },
+                  "Use_RSTA_Pin": {
+                    "value": "true"
+                  },
+                  "Use_RSTB_Pin": {
+                    "value": "true"
+                  },
+                  "use_bram_block": {
+                    "value": "BRAM_Controller"
+                  }
+                }
+              }
+            },
+            "interface_nets": {
+              "dlmb_bram_if_cntlr_BRAM_PORT": {
+                "interface_ports": [
+                  "blk_mem_gen_0/BRAM_PORTA",
+                  "dlmb_bram_if_cntlr/BRAM_PORT"
+                ]
+              },
+              "ilmb_bram_if_cntlr_BRAM_PORT": {
+                "interface_ports": [
+                  "blk_mem_gen_0/BRAM_PORTB",
+                  "ilmb_bram_if_cntlr/BRAM_PORT"
+                ]
+              },
+              "microblaze_0_dlmb": {
+                "interface_ports": [
+                  "DLMB",
+                  "dlmb_v10/LMB_M"
+                ]
+              },
+              "microblaze_0_dlmb_bus": {
+                "interface_ports": [
+                  "dlmb_v10/LMB_Sl_0",
+                  "dlmb_bram_if_cntlr/SLMB"
+                ]
+              },
+              "microblaze_0_ilmb": {
+                "interface_ports": [
+                  "ILMB",
+                  "ilmb_v10/LMB_M"
+                ]
+              },
+              "microblaze_0_ilmb_bus": {
+                "interface_ports": [
+                  "ilmb_v10/LMB_Sl_0",
+                  "ilmb_bram_if_cntlr/SLMB"
+                ]
+              }
+            },
+            "nets": {
+              "SYS_Rst_1": {
+                "ports": [
+                  "SYS_Rst",
+                  "dlmb_bram_if_cntlr/LMB_Rst",
+                  "dlmb_v10/SYS_Rst",
+                  "ilmb_bram_if_cntlr/LMB_Rst",
+                  "ilmb_v10/SYS_Rst"
+                ]
+              },
+              "microblaze_0_Clk": {
+                "ports": [
+                  "LMB_Clk",
+                  "dlmb_bram_if_cntlr/LMB_Clk",
+                  "dlmb_v10/LMB_Clk",
+                  "ilmb_bram_if_cntlr/LMB_Clk",
+                  "ilmb_v10/LMB_Clk"
+                ]
+              }
+            }
+          },
+          "axi_iic_0": {
+            "vlnv": "xilinx.com:ip:axi_iic:2.0",
+            "xci_name": "HDMI_SS_axi_iic_0_0",
+            "xci_path": "ip\\HDMI_SS_axi_iic_0_0\\HDMI_SS_axi_iic_0_0.xci",
+            "inst_hier_path": "microblaze_ss/axi_iic_0"
+          },
+          "axi_uartlite_0": {
+            "vlnv": "xilinx.com:ip:axi_uartlite:2.0",
+            "xci_name": "HDMI_SS_axi_uartlite_0_0",
+            "xci_path": "ip\\HDMI_SS_axi_uartlite_0_0\\HDMI_SS_axi_uartlite_0_0.xci",
+            "inst_hier_path": "microblaze_ss/axi_uartlite_0",
+            "parameters": {
+              "C_BAUDRATE": {
+                "value": "115200"
+              }
+            }
+          },
+          "mdm_0": {
+            "vlnv": "xilinx.com:ip:mdm:3.2",
+            "xci_name": "HDMI_SS_mdm_0_0",
+            "xci_path": "ip\\HDMI_SS_mdm_0_0\\HDMI_SS_mdm_0_0.xci",
+            "inst_hier_path": "microblaze_ss/mdm_0",
+            "parameters": {
+              "C_USE_UART": {
+                "value": "1"
+              }
+            }
+          },
+          "microblaze_0": {
+            "vlnv": "xilinx.com:ip:microblaze:10.0",
+            "xci_name": "HDMI_SS_microblaze_0_0",
+            "xci_path": "ip\\HDMI_SS_microblaze_0_0\\HDMI_SS_microblaze_0_0.xci",
+            "inst_hier_path": "microblaze_ss/microblaze_0",
+            "parameters": {
+              "C_DEBUG_ENABLED": {
+                "value": "1"
+              },
+              "C_D_AXI": {
+                "value": "1"
+              },
+              "C_D_LMB": {
+                "value": "1"
+              },
+              "C_I_LMB": {
+                "value": "1"
+              }
+            },
+            "interface_ports": {
+              "DLMB": {
+                "vlnv": "xilinx.com:interface:lmb_rtl:1.0",
+                "mode": "Master",
+                "address_space_ref": "Data",
+                "base_address": {
+                  "minimum": "0x00000000",
+                  "maximum": "0xFFFFFFFF",
+                  "width": "32"
+                }
+              },
+              "ILMB": {
+                "vlnv": "xilinx.com:interface:lmb_rtl:1.0",
+                "mode": "Master",
+                "address_space_ref": "Instruction",
+                "base_address": {
+                  "minimum": "0x00000000",
+                  "maximum": "0xFFFFFFFF",
+                  "width": "32"
+                }
+              },
+              "M_AXI_DP": {
+                "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+                "mode": "Master",
+                "address_space_ref": "Data",
+                "base_address": {
+                  "minimum": "0x00000000",
+                  "maximum": "0xFFFFFFFF",
+                  "width": "32"
+                }
+              }
+            },
+            "addressing": {
+              "address_spaces": {
+                "Data": {
+                  "range": "4G",
+                  "width": "32"
+                },
+                "Instruction": {
+                  "range": "4G",
+                  "width": "32"
+                }
+              }
+            }
+          },
+          "microblaze_0_axi_intc": {
+            "vlnv": "xilinx.com:ip:axi_intc:4.1",
+            "xci_name": "HDMI_SS_microblaze_0_axi_intc_0",
+            "xci_path": "ip\\HDMI_SS_microblaze_0_axi_intc_0\\HDMI_SS_microblaze_0_axi_intc_0.xci",
+            "inst_hier_path": "microblaze_ss/microblaze_0_axi_intc",
+            "parameters": {
+              "C_HAS_FAST": {
+                "value": "1"
+              },
+              "C_IRQ_IS_LEVEL": {
+                "value": "0"
+              }
+            }
+          },
+          "microblaze_0_xlconcat": {
+            "vlnv": "xilinx.com:ip:xlconcat:2.1",
+            "xci_name": "HDMI_SS_microblaze_0_xlconcat_0",
+            "xci_path": "ip\\HDMI_SS_microblaze_0_xlconcat_0\\HDMI_SS_microblaze_0_xlconcat_0.xci",
+            "inst_hier_path": "microblaze_ss/microblaze_0_xlconcat",
+            "parameters": {
+              "NUM_PORTS": {
+                "value": "4"
+              }
+            }
+          },
+          "proc_sys_reset_0": {
+            "vlnv": "xilinx.com:ip:proc_sys_reset:5.0",
+            "xci_name": "HDMI_SS_proc_sys_reset_0_1",
+            "xci_path": "ip\\HDMI_SS_proc_sys_reset_0_1\\HDMI_SS_proc_sys_reset_0_1.xci",
+            "inst_hier_path": "microblaze_ss/proc_sys_reset_0"
+          },
+          "microblaze_0_axi_periph": {
+            "vlnv": "xilinx.com:ip:axi_interconnect:2.1",
+            "xci_path": "ip\\HDMI_SS_microblaze_0_axi_periph_0\\HDMI_SS_microblaze_0_axi_periph_0.xci",
+            "inst_hier_path": "microblaze_ss/microblaze_0_axi_periph",
+            "xci_name": "HDMI_SS_microblaze_0_axi_periph_0",
+            "parameters": {
+              "NUM_MI": {
+                "value": "8"
+              },
+              "SYNCHRONIZATION_STAGES": {
+                "value": "2"
+              }
+            },
+            "interface_ports": {
+              "S00_AXI": {
+                "mode": "Slave",
+                "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+              },
+              "M00_AXI": {
+                "mode": "Master",
+                "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+              },
+              "M01_AXI": {
+                "mode": "Master",
+                "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+              },
+              "M02_AXI": {
+                "mode": "Master",
+                "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+              },
+              "M03_AXI": {
+                "mode": "Master",
+                "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+              },
+              "M04_AXI": {
+                "mode": "Master",
+                "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+              },
+              "M05_AXI": {
+                "mode": "Master",
+                "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+                "parameters": {
+                  "CLK_DOMAIN": {
+                    "value": "HDMI_SS_iCPU_CLK_IN",
+                    "value_src": "undefined"
+                  }
+                }
+              },
+              "M06_AXI": {
+                "mode": "Master",
+                "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+              },
+              "M07_AXI": {
+                "mode": "Master",
+                "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+              }
+            },
+            "ports": {
+              "ACLK": {
+                "type": "clk",
+                "direction": "I",
+                "parameters": {
+                  "ASSOCIATED_RESET": {
+                    "value": "ARESETN"
+                  }
+                }
+              },
+              "ARESETN": {
+                "type": "rst",
+                "direction": "I"
+              },
+              "S00_ACLK": {
+                "type": "clk",
+                "direction": "I",
+                "parameters": {
+                  "ASSOCIATED_BUSIF": {
+                    "value": "S00_AXI"
+                  },
+                  "ASSOCIATED_RESET": {
+                    "value": "S00_ARESETN"
+                  }
+                }
+              },
+              "S00_ARESETN": {
+                "type": "rst",
+                "direction": "I"
+              },
+              "M00_ACLK": {
+                "type": "clk",
+                "direction": "I",
+                "parameters": {
+                  "ASSOCIATED_BUSIF": {
+                    "value": "M00_AXI"
+                  },
+                  "ASSOCIATED_RESET": {
+                    "value": "M00_ARESETN"
+                  }
+                }
+              },
+              "M00_ARESETN": {
+                "type": "rst",
+                "direction": "I"
+              },
+              "M01_ACLK": {
+                "type": "clk",
+                "direction": "I",
+                "parameters": {
+                  "ASSOCIATED_BUSIF": {
+                    "value": "M01_AXI"
+                  },
+                  "ASSOCIATED_RESET": {
+                    "value": "M01_ARESETN"
+                  }
+                }
+              },
+              "M01_ARESETN": {
+                "type": "rst",
+                "direction": "I"
+              },
+              "M02_ACLK": {
+                "type": "clk",
+                "direction": "I",
+                "parameters": {
+                  "ASSOCIATED_BUSIF": {
+                    "value": "M02_AXI"
+                  },
+                  "ASSOCIATED_RESET": {
+                    "value": "M02_ARESETN"
+                  }
+                }
+              },
+              "M02_ARESETN": {
+                "type": "rst",
+                "direction": "I"
+              },
+              "M03_ACLK": {
+                "type": "clk",
+                "direction": "I",
+                "parameters": {
+                  "ASSOCIATED_BUSIF": {
+                    "value": "M03_AXI"
+                  },
+                  "ASSOCIATED_RESET": {
+                    "value": "M03_ARESETN"
+                  }
+                }
+              },
+              "M03_ARESETN": {
+                "type": "rst",
+                "direction": "I"
+              },
+              "M04_ACLK": {
+                "type": "clk",
+                "direction": "I",
+                "parameters": {
+                  "ASSOCIATED_BUSIF": {
+                    "value": "M04_AXI"
+                  },
+                  "ASSOCIATED_RESET": {
+                    "value": "M04_ARESETN"
+                  }
+                }
+              },
+              "M04_ARESETN": {
+                "type": "rst",
+                "direction": "I"
+              },
+              "M05_ACLK": {
+                "type": "clk",
+                "direction": "I",
+                "parameters": {
+                  "ASSOCIATED_BUSIF": {
+                    "value": "M05_AXI"
+                  },
+                  "ASSOCIATED_RESET": {
+                    "value": "M05_ARESETN"
+                  }
+                }
+              },
+              "M05_ARESETN": {
+                "type": "rst",
+                "direction": "I"
+              },
+              "M06_ACLK": {
+                "type": "clk",
+                "direction": "I",
+                "parameters": {
+                  "ASSOCIATED_BUSIF": {
+                    "value": "M06_AXI"
+                  },
+                  "ASSOCIATED_RESET": {
+                    "value": "M06_ARESETN"
+                  }
+                }
+              },
+              "M06_ARESETN": {
+                "type": "rst",
+                "direction": "I"
+              },
+              "M07_ACLK": {
+                "type": "clk",
+                "direction": "I",
+                "parameters": {
+                  "ASSOCIATED_BUSIF": {
+                    "value": "M07_AXI"
+                  },
+                  "ASSOCIATED_RESET": {
+                    "value": "M07_ARESETN"
+                  }
+                }
+              },
+              "M07_ARESETN": {
+                "type": "rst",
+                "direction": "I"
+              }
+            },
+            "components": {
+              "xbar": {
+                "vlnv": "xilinx.com:ip:axi_crossbar:2.1",
+                "xci_name": "HDMI_SS_xbar_0",
+                "xci_path": "ip\\HDMI_SS_xbar_0\\HDMI_SS_xbar_0.xci",
+                "inst_hier_path": "microblaze_ss/microblaze_0_axi_periph/xbar",
+                "parameters": {
+                  "NUM_MI": {
+                    "value": "8"
+                  },
+                  "NUM_SI": {
+                    "value": "1"
+                  },
+                  "STRATEGY": {
+                    "value": "0"
+                  }
+                },
+                "interface_ports": {
+                  "S00_AXI": {
+                    "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+                    "mode": "Slave",
+                    "bridges": [
+                      "M00_AXI",
+                      "M01_AXI",
+                      "M02_AXI",
+                      "M03_AXI",
+                      "M04_AXI",
+                      "M05_AXI",
+                      "M06_AXI",
+                      "M07_AXI"
+                    ]
+                  }
+                }
+              },
+              "s00_couplers": {
+                "interface_ports": {
+                  "M_AXI": {
+                    "mode": "Master",
+                    "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                    "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+                  },
+                  "S_AXI": {
+                    "mode": "Slave",
+                    "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                    "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+                  }
+                },
+                "ports": {
+                  "M_ACLK": {
+                    "type": "clk",
+                    "direction": "I",
+                    "parameters": {
+                      "ASSOCIATED_BUSIF": {
+                        "value": "M_AXI"
+                      },
+                      "ASSOCIATED_RESET": {
+                        "value": "M_ARESETN"
+                      }
+                    }
+                  },
+                  "M_ARESETN": {
+                    "type": "rst",
+                    "direction": "I"
+                  },
+                  "S_ACLK": {
+                    "type": "clk",
+                    "direction": "I",
+                    "parameters": {
+                      "ASSOCIATED_BUSIF": {
+                        "value": "S_AXI"
+                      },
+                      "ASSOCIATED_RESET": {
+                        "value": "S_ARESETN"
+                      }
+                    }
+                  },
+                  "S_ARESETN": {
+                    "type": "rst",
+                    "direction": "I"
+                  }
+                },
+                "interface_nets": {
+                  "s00_couplers_to_s00_couplers": {
+                    "interface_ports": [
+                      "S_AXI",
+                      "M_AXI"
+                    ]
+                  }
+                }
+              },
+              "m00_couplers": {
+                "interface_ports": {
+                  "M_AXI": {
+                    "mode": "Master",
+                    "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                    "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+                  },
+                  "S_AXI": {
+                    "mode": "Slave",
+                    "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                    "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+                  }
+                },
+                "ports": {
+                  "M_ACLK": {
+                    "type": "clk",
+                    "direction": "I",
+                    "parameters": {
+                      "ASSOCIATED_BUSIF": {
+                        "value": "M_AXI"
+                      },
+                      "ASSOCIATED_RESET": {
+                        "value": "M_ARESETN"
+                      }
+                    }
+                  },
+                  "M_ARESETN": {
+                    "type": "rst",
+                    "direction": "I"
+                  },
+                  "S_ACLK": {
+                    "type": "clk",
+                    "direction": "I",
+                    "parameters": {
+                      "ASSOCIATED_BUSIF": {
+                        "value": "S_AXI"
+                      },
+                      "ASSOCIATED_RESET": {
+                        "value": "S_ARESETN"
+                      }
+                    }
+                  },
+                  "S_ARESETN": {
+                    "type": "rst",
+                    "direction": "I"
+                  }
+                },
+                "interface_nets": {
+                  "m00_couplers_to_m00_couplers": {
+                    "interface_ports": [
+                      "S_AXI",
+                      "M_AXI"
+                    ]
+                  }
+                }
+              },
+              "m01_couplers": {
+                "interface_ports": {
+                  "M_AXI": {
+                    "mode": "Master",
+                    "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                    "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+                  },
+                  "S_AXI": {
+                    "mode": "Slave",
+                    "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                    "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+                  }
+                },
+                "ports": {
+                  "M_ACLK": {
+                    "type": "clk",
+                    "direction": "I",
+                    "parameters": {
+                      "ASSOCIATED_BUSIF": {
+                        "value": "M_AXI"
+                      },
+                      "ASSOCIATED_RESET": {
+                        "value": "M_ARESETN"
+                      }
+                    }
+                  },
+                  "M_ARESETN": {
+                    "type": "rst",
+                    "direction": "I"
+                  },
+                  "S_ACLK": {
+                    "type": "clk",
+                    "direction": "I",
+                    "parameters": {
+                      "ASSOCIATED_BUSIF": {
+                        "value": "S_AXI"
+                      },
+                      "ASSOCIATED_RESET": {
+                        "value": "S_ARESETN"
+                      }
+                    }
+                  },
+                  "S_ARESETN": {
+                    "type": "rst",
+                    "direction": "I"
+                  }
+                },
+                "interface_nets": {
+                  "m01_couplers_to_m01_couplers": {
+                    "interface_ports": [
+                      "S_AXI",
+                      "M_AXI"
+                    ]
+                  }
+                }
+              },
+              "m02_couplers": {
+                "interface_ports": {
+                  "M_AXI": {
+                    "mode": "Master",
+                    "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                    "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+                  },
+                  "S_AXI": {
+                    "mode": "Slave",
+                    "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                    "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+                  }
+                },
+                "ports": {
+                  "M_ACLK": {
+                    "type": "clk",
+                    "direction": "I",
+                    "parameters": {
+                      "ASSOCIATED_BUSIF": {
+                        "value": "M_AXI"
+                      },
+                      "ASSOCIATED_RESET": {
+                        "value": "M_ARESETN"
+                      }
+                    }
+                  },
+                  "M_ARESETN": {
+                    "type": "rst",
+                    "direction": "I"
+                  },
+                  "S_ACLK": {
+                    "type": "clk",
+                    "direction": "I",
+                    "parameters": {
+                      "ASSOCIATED_BUSIF": {
+                        "value": "S_AXI"
+                      },
+                      "ASSOCIATED_RESET": {
+                        "value": "S_ARESETN"
+                      }
+                    }
+                  },
+                  "S_ARESETN": {
+                    "type": "rst",
+                    "direction": "I"
+                  }
+                },
+                "interface_nets": {
+                  "m02_couplers_to_m02_couplers": {
+                    "interface_ports": [
+                      "S_AXI",
+                      "M_AXI"
+                    ]
+                  }
+                }
+              },
+              "m03_couplers": {
+                "interface_ports": {
+                  "M_AXI": {
+                    "mode": "Master",
+                    "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                    "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+                  },
+                  "S_AXI": {
+                    "mode": "Slave",
+                    "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                    "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+                  }
+                },
+                "ports": {
+                  "M_ACLK": {
+                    "type": "clk",
+                    "direction": "I",
+                    "parameters": {
+                      "ASSOCIATED_BUSIF": {
+                        "value": "M_AXI"
+                      },
+                      "ASSOCIATED_RESET": {
+                        "value": "M_ARESETN"
+                      }
+                    }
+                  },
+                  "M_ARESETN": {
+                    "type": "rst",
+                    "direction": "I"
+                  },
+                  "S_ACLK": {
+                    "type": "clk",
+                    "direction": "I",
+                    "parameters": {
+                      "ASSOCIATED_BUSIF": {
+                        "value": "S_AXI"
+                      },
+                      "ASSOCIATED_RESET": {
+                        "value": "S_ARESETN"
+                      }
+                    }
+                  },
+                  "S_ARESETN": {
+                    "type": "rst",
+                    "direction": "I"
+                  }
+                },
+                "interface_nets": {
+                  "m03_couplers_to_m03_couplers": {
+                    "interface_ports": [
+                      "S_AXI",
+                      "M_AXI"
+                    ]
+                  }
+                }
+              },
+              "m04_couplers": {
+                "interface_ports": {
+                  "M_AXI": {
+                    "mode": "Master",
+                    "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                    "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+                  },
+                  "S_AXI": {
+                    "mode": "Slave",
+                    "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                    "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+                  }
+                },
+                "ports": {
+                  "M_ACLK": {
+                    "type": "clk",
+                    "direction": "I",
+                    "parameters": {
+                      "ASSOCIATED_BUSIF": {
+                        "value": "M_AXI"
+                      },
+                      "ASSOCIATED_RESET": {
+                        "value": "M_ARESETN"
+                      }
+                    }
+                  },
+                  "M_ARESETN": {
+                    "type": "rst",
+                    "direction": "I"
+                  },
+                  "S_ACLK": {
+                    "type": "clk",
+                    "direction": "I",
+                    "parameters": {
+                      "ASSOCIATED_BUSIF": {
+                        "value": "S_AXI"
+                      },
+                      "ASSOCIATED_RESET": {
+                        "value": "S_ARESETN"
+                      }
+                    }
+                  },
+                  "S_ARESETN": {
+                    "type": "rst",
+                    "direction": "I"
+                  }
+                },
+                "interface_nets": {
+                  "m04_couplers_to_m04_couplers": {
+                    "interface_ports": [
+                      "S_AXI",
+                      "M_AXI"
+                    ]
+                  }
+                }
+              },
+              "m05_couplers": {
+                "interface_ports": {
+                  "M_AXI": {
+                    "mode": "Master",
+                    "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                    "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+                  },
+                  "S_AXI": {
+                    "mode": "Slave",
+                    "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                    "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+                  }
+                },
+                "ports": {
+                  "M_ACLK": {
+                    "type": "clk",
+                    "direction": "I",
+                    "parameters": {
+                      "ASSOCIATED_BUSIF": {
+                        "value": "M_AXI"
+                      },
+                      "ASSOCIATED_RESET": {
+                        "value": "M_ARESETN"
+                      }
+                    }
+                  },
+                  "M_ARESETN": {
+                    "type": "rst",
+                    "direction": "I"
+                  },
+                  "S_ACLK": {
+                    "type": "clk",
+                    "direction": "I",
+                    "parameters": {
+                      "ASSOCIATED_BUSIF": {
+                        "value": "S_AXI"
+                      },
+                      "ASSOCIATED_RESET": {
+                        "value": "S_ARESETN"
+                      }
+                    }
+                  },
+                  "S_ARESETN": {
+                    "type": "rst",
+                    "direction": "I"
+                  }
+                },
+                "interface_nets": {
+                  "m05_couplers_to_m05_couplers": {
+                    "interface_ports": [
+                      "S_AXI",
+                      "M_AXI"
+                    ]
+                  }
+                }
+              },
+              "m06_couplers": {
+                "interface_ports": {
+                  "M_AXI": {
+                    "mode": "Master",
+                    "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                    "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+                  },
+                  "S_AXI": {
+                    "mode": "Slave",
+                    "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                    "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+                  }
+                },
+                "ports": {
+                  "M_ACLK": {
+                    "type": "clk",
+                    "direction": "I",
+                    "parameters": {
+                      "ASSOCIATED_BUSIF": {
+                        "value": "M_AXI"
+                      },
+                      "ASSOCIATED_RESET": {
+                        "value": "M_ARESETN"
+                      }
+                    }
+                  },
+                  "M_ARESETN": {
+                    "type": "rst",
+                    "direction": "I"
+                  },
+                  "S_ACLK": {
+                    "type": "clk",
+                    "direction": "I",
+                    "parameters": {
+                      "ASSOCIATED_BUSIF": {
+                        "value": "S_AXI"
+                      },
+                      "ASSOCIATED_RESET": {
+                        "value": "S_ARESETN"
+                      }
+                    }
+                  },
+                  "S_ARESETN": {
+                    "type": "rst",
+                    "direction": "I"
+                  }
+                },
+                "interface_nets": {
+                  "m06_couplers_to_m06_couplers": {
+                    "interface_ports": [
+                      "S_AXI",
+                      "M_AXI"
+                    ]
+                  }
+                }
+              },
+              "m07_couplers": {
+                "interface_ports": {
+                  "M_AXI": {
+                    "mode": "Master",
+                    "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                    "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+                  },
+                  "S_AXI": {
+                    "mode": "Slave",
+                    "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+                    "vlnv": "xilinx.com:interface:aximm_rtl:1.0"
+                  }
+                },
+                "ports": {
+                  "M_ACLK": {
+                    "type": "clk",
+                    "direction": "I",
+                    "parameters": {
+                      "ASSOCIATED_BUSIF": {
+                        "value": "M_AXI"
+                      },
+                      "ASSOCIATED_RESET": {
+                        "value": "M_ARESETN"
+                      }
+                    }
+                  },
+                  "M_ARESETN": {
+                    "type": "rst",
+                    "direction": "I"
+                  },
+                  "S_ACLK": {
+                    "type": "clk",
+                    "direction": "I",
+                    "parameters": {
+                      "ASSOCIATED_BUSIF": {
+                        "value": "S_AXI"
+                      },
+                      "ASSOCIATED_RESET": {
+                        "value": "S_ARESETN"
+                      }
+                    }
+                  },
+                  "S_ARESETN": {
+                    "type": "rst",
+                    "direction": "I"
+                  }
+                },
+                "interface_nets": {
+                  "m07_couplers_to_m07_couplers": {
+                    "interface_ports": [
+                      "S_AXI",
+                      "M_AXI"
+                    ]
+                  }
+                }
+              }
+            },
+            "interface_nets": {
+              "m00_couplers_to_microblaze_0_axi_periph": {
+                "interface_ports": [
+                  "M00_AXI",
+                  "m00_couplers/M_AXI"
+                ]
+              },
+              "m01_couplers_to_microblaze_0_axi_periph": {
+                "interface_ports": [
+                  "M01_AXI",
+                  "m01_couplers/M_AXI"
+                ]
+              },
+              "m02_couplers_to_microblaze_0_axi_periph": {
+                "interface_ports": [
+                  "M02_AXI",
+                  "m02_couplers/M_AXI"
+                ]
+              },
+              "m03_couplers_to_microblaze_0_axi_periph": {
+                "interface_ports": [
+                  "M03_AXI",
+                  "m03_couplers/M_AXI"
+                ]
+              },
+              "m04_couplers_to_microblaze_0_axi_periph": {
+                "interface_ports": [
+                  "M04_AXI",
+                  "m04_couplers/M_AXI"
+                ]
+              },
+              "m05_couplers_to_microblaze_0_axi_periph": {
+                "interface_ports": [
+                  "M05_AXI",
+                  "m05_couplers/M_AXI"
+                ]
+              },
+              "m06_couplers_to_microblaze_0_axi_periph": {
+                "interface_ports": [
+                  "M06_AXI",
+                  "m06_couplers/M_AXI"
+                ]
+              },
+              "m07_couplers_to_microblaze_0_axi_periph": {
+                "interface_ports": [
+                  "M07_AXI",
+                  "m07_couplers/M_AXI"
+                ]
+              },
+              "microblaze_0_axi_periph_to_s00_couplers": {
+                "interface_ports": [
+                  "S00_AXI",
+                  "s00_couplers/S_AXI"
+                ]
+              },
+              "s00_couplers_to_xbar": {
+                "interface_ports": [
+                  "s00_couplers/M_AXI",
+                  "xbar/S00_AXI"
+                ]
+              },
+              "xbar_to_m00_couplers": {
+                "interface_ports": [
+                  "xbar/M00_AXI",
+                  "m00_couplers/S_AXI"
+                ]
+              },
+              "xbar_to_m01_couplers": {
+                "interface_ports": [
+                  "xbar/M01_AXI",
+                  "m01_couplers/S_AXI"
+                ]
+              },
+              "xbar_to_m02_couplers": {
+                "interface_ports": [
+                  "xbar/M02_AXI",
+                  "m02_couplers/S_AXI"
+                ]
+              },
+              "xbar_to_m03_couplers": {
+                "interface_ports": [
+                  "xbar/M03_AXI",
+                  "m03_couplers/S_AXI"
+                ]
+              },
+              "xbar_to_m04_couplers": {
+                "interface_ports": [
+                  "xbar/M04_AXI",
+                  "m04_couplers/S_AXI"
+                ]
+              },
+              "xbar_to_m05_couplers": {
+                "interface_ports": [
+                  "xbar/M05_AXI",
+                  "m05_couplers/S_AXI"
+                ]
+              },
+              "xbar_to_m06_couplers": {
+                "interface_ports": [
+                  "xbar/M06_AXI",
+                  "m06_couplers/S_AXI"
+                ]
+              },
+              "xbar_to_m07_couplers": {
+                "interface_ports": [
+                  "xbar/M07_AXI",
+                  "m07_couplers/S_AXI"
+                ]
+              }
+            },
+            "nets": {
+              "M00_ACLK_1": {
+                "ports": [
+                  "M00_ACLK",
+                  "m00_couplers/M_ACLK"
+                ]
+              },
+              "M00_ARESETN_1": {
+                "ports": [
+                  "M00_ARESETN",
+                  "m00_couplers/M_ARESETN"
+                ]
+              },
+              "M01_ACLK_1": {
+                "ports": [
+                  "M01_ACLK",
+                  "m01_couplers/M_ACLK"
+                ]
+              },
+              "M01_ARESETN_1": {
+                "ports": [
+                  "M01_ARESETN",
+                  "m01_couplers/M_ARESETN"
+                ]
+              },
+              "M02_ACLK_1": {
+                "ports": [
+                  "M02_ACLK",
+                  "m02_couplers/M_ACLK"
+                ]
+              },
+              "M02_ARESETN_1": {
+                "ports": [
+                  "M02_ARESETN",
+                  "m02_couplers/M_ARESETN"
+                ]
+              },
+              "M03_ACLK_1": {
+                "ports": [
+                  "M03_ACLK",
+                  "m03_couplers/M_ACLK"
+                ]
+              },
+              "M03_ARESETN_1": {
+                "ports": [
+                  "M03_ARESETN",
+                  "m03_couplers/M_ARESETN"
+                ]
+              },
+              "M04_ACLK_1": {
+                "ports": [
+                  "M04_ACLK",
+                  "m04_couplers/M_ACLK"
+                ]
+              },
+              "M04_ARESETN_1": {
+                "ports": [
+                  "M04_ARESETN",
+                  "m04_couplers/M_ARESETN"
+                ]
+              },
+              "M05_ACLK_1": {
+                "ports": [
+                  "M05_ACLK",
+                  "m05_couplers/M_ACLK"
+                ]
+              },
+              "M05_ARESETN_1": {
+                "ports": [
+                  "M05_ARESETN",
+                  "m05_couplers/M_ARESETN"
+                ]
+              },
+              "M06_ACLK_1": {
+                "ports": [
+                  "M06_ACLK",
+                  "m06_couplers/M_ACLK"
+                ]
+              },
+              "M06_ARESETN_1": {
+                "ports": [
+                  "M06_ARESETN",
+                  "m06_couplers/M_ARESETN"
+                ]
+              },
+              "M07_ACLK_1": {
+                "ports": [
+                  "M07_ACLK",
+                  "m07_couplers/M_ACLK"
+                ]
+              },
+              "M07_ARESETN_1": {
+                "ports": [
+                  "M07_ARESETN",
+                  "m07_couplers/M_ARESETN"
+                ]
+              },
+              "S00_ACLK_1": {
+                "ports": [
+                  "S00_ACLK",
+                  "s00_couplers/S_ACLK"
+                ]
+              },
+              "S00_ARESETN_1": {
+                "ports": [
+                  "S00_ARESETN",
+                  "s00_couplers/S_ARESETN"
+                ]
+              },
+              "microblaze_0_axi_periph_ACLK_net": {
+                "ports": [
+                  "ACLK",
+                  "xbar/aclk",
+                  "s00_couplers/M_ACLK",
+                  "m00_couplers/S_ACLK",
+                  "m01_couplers/S_ACLK",
+                  "m02_couplers/S_ACLK",
+                  "m03_couplers/S_ACLK",
+                  "m04_couplers/S_ACLK",
+                  "m05_couplers/S_ACLK",
+                  "m06_couplers/S_ACLK",
+                  "m07_couplers/S_ACLK"
+                ]
+              },
+              "microblaze_0_axi_periph_ARESETN_net": {
+                "ports": [
+                  "ARESETN",
+                  "xbar/aresetn",
+                  "s00_couplers/M_ARESETN",
+                  "m00_couplers/S_ARESETN",
+                  "m01_couplers/S_ARESETN",
+                  "m02_couplers/S_ARESETN",
+                  "m03_couplers/S_ARESETN",
+                  "m04_couplers/S_ARESETN",
+                  "m05_couplers/S_ARESETN",
+                  "m06_couplers/S_ARESETN",
+                  "m07_couplers/S_ARESETN"
+                ]
+              }
+            }
+          }
+        },
+        "interface_nets": {
+          "Conn1": {
+            "interface_ports": [
+              "IIC",
+              "axi_iic_0/IIC"
+            ]
+          },
+          "Conn2": {
+            "interface_ports": [
+              "M04_AXI",
+              "microblaze_0_axi_periph/M04_AXI"
+            ]
+          },
+          "Conn3": {
+            "interface_ports": [
+              "M02_AXI",
+              "microblaze_0_axi_periph/M02_AXI"
+            ]
+          },
+          "Conn4": {
+            "interface_ports": [
+              "M03_AXI",
+              "microblaze_0_axi_periph/M03_AXI"
+            ]
+          },
+          "Conn5": {
+            "interface_ports": [
+              "UART",
+              "axi_uartlite_0/UART"
+            ]
+          },
+          "mdm_0_MBDEBUG_0": {
+            "interface_ports": [
+              "microblaze_0/DEBUG",
+              "mdm_0/MBDEBUG_0"
+            ]
+          },
+          "microblaze_0_axi_dp": {
+            "interface_ports": [
+              "microblaze_0_axi_periph/S00_AXI",
+              "microblaze_0/M_AXI_DP"
+            ]
+          },
+          "microblaze_0_axi_periph_M01_AXI": {
+            "interface_ports": [
+              "microblaze_0_axi_periph/M01_AXI",
+              "axi_iic_0/S_AXI"
+            ]
+          },
+          "microblaze_0_axi_periph_M05_AXI": {
+            "interface_ports": [
+              "M05_AXI",
+              "microblaze_0_axi_periph/M05_AXI"
+            ]
+          },
+          "microblaze_0_axi_periph_M06_AXI": {
+            "interface_ports": [
+              "microblaze_0_axi_periph/M06_AXI",
+              "mdm_0/S_AXI"
+            ]
+          },
+          "microblaze_0_axi_periph_M07_AXI": {
+            "interface_ports": [
+              "microblaze_0_axi_periph/M07_AXI",
+              "axi_uartlite_0/S_AXI"
+            ]
+          },
+          "microblaze_0_dlmb_1": {
+            "interface_ports": [
+              "microblaze_0/DLMB",
+              "microblaze_0_local_memory/DLMB"
+            ]
+          },
+          "microblaze_0_ilmb_1": {
+            "interface_ports": [
+              "microblaze_0/ILMB",
+              "microblaze_0_local_memory/ILMB"
+            ]
+          },
+          "microblaze_0_intc_axi": {
+            "interface_ports": [
+              "microblaze_0_axi_periph/M00_AXI",
+              "microblaze_0_axi_intc/s_axi"
+            ]
+          },
+          "microblaze_0_interrupt": {
+            "interface_ports": [
+              "microblaze_0_axi_intc/interrupt",
+              "microblaze_0/INTERRUPT"
+            ]
+          }
+        },
+        "nets": {
+          "ARESETN_1": {
+            "ports": [
+              "proc_sys_reset_0/peripheral_aresetn",
+              "oPERIPH_RST",
+              "axi_iic_0/s_axi_aresetn",
+              "axi_uartlite_0/s_axi_aresetn",
+              "mdm_0/S_AXI_ARESETN",
+              "microblaze_0_axi_intc/s_axi_aresetn",
+              "microblaze_0_axi_periph/S00_ARESETN",
+              "microblaze_0_axi_periph/M00_ARESETN",
+              "microblaze_0_axi_periph/M01_ARESETN",
+              "microblaze_0_axi_periph/M02_ARESETN",
+              "microblaze_0_axi_periph/M03_ARESETN",
+              "microblaze_0_axi_periph/M04_ARESETN",
+              "microblaze_0_axi_periph/M05_ARESETN",
+              "microblaze_0_axi_periph/M06_ARESETN",
+              "microblaze_0_axi_periph/M07_ARESETN"
+            ]
+          },
+          "In0_1": {
+            "ports": [
+              "In0",
+              "microblaze_0_xlconcat/In0"
+            ]
+          },
+          "In1_1": {
+            "ports": [
+              "In1",
+              "microblaze_0_xlconcat/In1"
+            ]
+          },
+          "In2_1": {
+            "ports": [
+              "In2",
+              "microblaze_0_xlconcat/In2"
+            ]
+          },
+          "In3_1": {
+            "ports": [
+              "In3",
+              "microblaze_0_xlconcat/In3"
+            ]
+          },
+          "SYS_Rst_1": {
+            "ports": [
+              "iCPU_RST",
+              "proc_sys_reset_0/ext_reset_in"
+            ]
+          },
+          "dcm_locked_1": {
+            "ports": [
+              "iDCM_LOCKED",
+              "proc_sys_reset_0/dcm_locked"
+            ]
+          },
+          "mdm_0_Debug_SYS_Rst": {
+            "ports": [
+              "mdm_0/Debug_SYS_Rst",
+              "proc_sys_reset_0/mb_debug_sys_rst"
+            ]
+          },
+          "microblaze_0_Clk": {
+            "ports": [
+              "Clk",
+              "oAXI_CLK_OUT",
+              "axi_iic_0/s_axi_aclk",
+              "axi_uartlite_0/s_axi_aclk",
+              "mdm_0/S_AXI_ACLK",
+              "microblaze_0/Clk",
+              "microblaze_0_axi_intc/s_axi_aclk",
+              "microblaze_0_axi_intc/processor_clk",
+              "proc_sys_reset_0/slowest_sync_clk",
+              "microblaze_0_local_memory/LMB_Clk",
+              "microblaze_0_axi_periph/ACLK",
+              "microblaze_0_axi_periph/S00_ACLK",
+              "microblaze_0_axi_periph/M00_ACLK",
+              "microblaze_0_axi_periph/M01_ACLK",
+              "microblaze_0_axi_periph/M02_ACLK",
+              "microblaze_0_axi_periph/M03_ACLK",
+              "microblaze_0_axi_periph/M04_ACLK",
+              "microblaze_0_axi_periph/M05_ACLK",
+              "microblaze_0_axi_periph/M06_ACLK",
+              "microblaze_0_axi_periph/M07_ACLK"
+            ]
+          },
+          "microblaze_0_intr": {
+            "ports": [
+              "microblaze_0_xlconcat/dout",
+              "microblaze_0_axi_intc/intr"
+            ]
+          },
+          "proc_sys_reset_0_bus_struct_reset": {
+            "ports": [
+              "proc_sys_reset_0/bus_struct_reset",
+              "microblaze_0_local_memory/SYS_Rst"
+            ]
+          },
+          "proc_sys_reset_0_interconnect_aresetn": {
+            "ports": [
+              "proc_sys_reset_0/interconnect_aresetn",
+              "microblaze_0_axi_periph/ARESETN"
+            ]
+          },
+          "proc_sys_reset_0_mb_reset": {
+            "ports": [
+              "proc_sys_reset_0/mb_reset",
+              "microblaze_0/Reset",
+              "microblaze_0_axi_intc/processor_rst"
+            ]
+          }
+        }
+      },
+      "gtnorthrefclk_buf": {
+        "ports": {
+          "dru_gt_o": {
+            "direction": "O",
+            "left": "0",
+            "right": "0"
+          },
+          "dru_gt_odiv2": {
+            "direction": "O",
+            "left": "0",
+            "right": "0"
+          },
+          "clk_in_p": {
+            "direction": "I"
+          },
+          "clk_in_n": {
+            "direction": "I"
+          }
+        },
+        "components": {
+          "util_ds_buf_0": {
+            "vlnv": "xilinx.com:ip:util_ds_buf:2.1",
+            "xci_name": "HDMI_SS_util_ds_buf_0_0",
+            "xci_path": "ip\\HDMI_SS_util_ds_buf_0_0\\HDMI_SS_util_ds_buf_0_0.xci",
+            "inst_hier_path": "gtnorthrefclk_buf/util_ds_buf_0",
+            "parameters": {
+              "C_BUF_TYPE": {
+                "value": "IBUFDSGTE"
+              }
+            }
+          },
+          "util_ds_buf_1": {
+            "vlnv": "xilinx.com:ip:util_ds_buf:2.1",
+            "xci_name": "HDMI_SS_util_ds_buf_1_0",
+            "xci_path": "ip\\HDMI_SS_util_ds_buf_1_0\\HDMI_SS_util_ds_buf_1_0.xci",
+            "inst_hier_path": "gtnorthrefclk_buf/util_ds_buf_1",
+            "parameters": {
+              "C_BUF_TYPE": {
+                "value": "BUFG_GT"
+              }
+            }
+          },
+          "const_vcc": {
+            "vlnv": "xilinx.com:ip:xlconstant:1.1",
+            "xci_name": "HDMI_SS_xlconstant_0_0",
+            "xci_path": "ip\\HDMI_SS_xlconstant_0_0\\HDMI_SS_xlconstant_0_0.xci",
+            "inst_hier_path": "gtnorthrefclk_buf/const_vcc"
+          }
+        },
+        "nets": {
+          "clk_in_n_1": {
+            "ports": [
+              "clk_in_n",
+              "util_ds_buf_0/IBUF_DS_N"
+            ]
+          },
+          "clk_in_p_1": {
+            "ports": [
+              "clk_in_p",
+              "util_ds_buf_0/IBUF_DS_P"
+            ]
+          },
+          "util_ds_buf_0_IBUF_DS_ODIV2": {
+            "ports": [
+              "util_ds_buf_0/IBUF_DS_ODIV2",
+              "util_ds_buf_1/BUFG_GT_I"
+            ]
+          },
+          "util_ds_buf_0_IBUF_OUT": {
+            "ports": [
+              "util_ds_buf_0/IBUF_OUT",
+              "dru_gt_o"
+            ]
+          },
+          "util_ds_buf_1_BUFG_GT_O": {
+            "ports": [
+              "util_ds_buf_1/BUFG_GT_O",
+              "dru_gt_odiv2"
+            ]
+          },
+          "xlconstant_0_dout": {
+            "ports": [
+              "const_vcc/dout",
+              "util_ds_buf_1/BUFG_GT_CE"
+            ]
+          }
+        }
+      },
+      "v_hdmi_rx_ss_0": {
+        "vlnv": "xilinx.com:ip:v_hdmi_rx_ss:3.2",
+        "xci_name": "HDMI_SS_v_hdmi_rx_ss_0_0",
+        "xci_path": "ip\\HDMI_SS_v_hdmi_rx_ss_0_0\\HDMI_SS_v_hdmi_rx_ss_0_0.xci",
+        "inst_hier_path": "v_hdmi_rx_ss_0",
+        "parameters": {
+          "C_CD_INVERT": {
+            "value": "true"
+          },
+          "C_HPD_INVERT": {
+            "value": "true"
+          },
+          "C_INCLUDE_LOW_RESO_VID": {
+            "value": "true"
+          },
+          "C_INCLUDE_YUV420_SUP": {
+            "value": "false"
+          },
+          "C_MAX_BITS_PER_COMPONENT": {
+            "value": "12"
+          },
+          "C_VID_INTERFACE": {
+            "value": "0"
+          }
+        },
+        "interface_ports": {
+          "LINK_DATA0_IN": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0"
+          },
+          "LINK_DATA1_IN": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0"
+          },
+          "LINK_DATA2_IN": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0"
+          },
+          "S_AXI_CPU_IN": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+            "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+            "parameters": {
+              "ADDR_WIDTH": {
+                "value": "16"
+              },
+              "PROTOCOL": {
+                "value": "AXI4LITE"
+              }
+            },
+            "memory_map_ref": "S_AXI_CPU_IN"
+          },
+          "AUDIO_OUT": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0"
+          },
+          "DDC_OUT": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:iic:1.0",
+            "vlnv": "xilinx.com:interface:iic_rtl:1.0"
+          },
+          "SB_STATUS_IN": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0"
+          },
+          "VIDEO_OUT": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+            "parameters": {
+              "LAYERED_METADATA": {
+                "value": [
+                  "xilinx.com:interface:datatypes:1.0 {",
+                  "TDATA {datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value xilinx.com:video:G_B_R_444:1.0} bitwidth {attribs {resolve_type automatic dependency {}",
+                  "format long minimum {} maximum {}} value 36} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value 0} array_type {name {attribs {resolve_type immediate",
+                  "dependency {} format string minimum {} maximum {}} value rows} size {attribs {resolve_type generated dependency active_rows format long minimum {} maximum {}} value 1} stride {attribs {resolve_type",
+                  "generated dependency active_rows_stride format long minimum {} maximum {}} value 40} datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}}",
+                  "bitwidth {attribs {resolve_type automatic dependency {} format long minimum {} maximum {}} value 36} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {} maximum {}} value",
+                  "0} array_type {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value cols} size {attribs {resolve_type generated dependency active_cols format long minimum {}",
+                  "maximum {}} value 1} stride {attribs {resolve_type generated dependency active_cols_stride format long minimum {} maximum {}} value 40} datatype {name {attribs {resolve_type immediate dependency {}",
+                  "format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type automatic dependency {} format long minimum {} maximum {}} value 36} bitoffset {attribs {resolve_type immediate",
+                  "dependency {} format long minimum {} maximum {}} value 0} struct {field_G {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value G} enabled {attribs",
+                  "{resolve_type immediate dependency {} format bool minimum {} maximum {}} value true} datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}}",
+                  "bitwidth {attribs {resolve_type generated dependency video_data_width format long minimum {} maximum {}} value 12} bitoffset {attribs {resolve_type immediate dependency {} format long minimum {}",
+                  "maximum {}} value 0} integer {signed {attribs {resolve_type immediate dependency {} format bool minimum {} maximum {}} value true}}}} field_B {name {attribs {resolve_type immediate dependency {}",
+                  "format string minimum {} maximum {}} value B} enabled {attribs {resolve_type generated dependency video_comp1_enabled format bool minimum {} maximum {}} value true} datatype {name {attribs",
+                  "{resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs {resolve_type generated dependency video_data_width format long minimum {} maximum {}} value 12}",
+                  "bitoffset {attribs {resolve_type generated dependency video_comp1_offset format long minimum {} maximum {}} value 12} integer {signed {attribs {resolve_type immediate dependency {} format bool minimum",
+                  "{} maximum {}} value true}}}} field_R {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value R} enabled {attribs {resolve_type generated dependency",
+                  "video_comp2_enabled format bool minimum {} maximum {}} value true} datatype {name {attribs {resolve_type immediate dependency {} format string minimum {} maximum {}} value {}} bitwidth {attribs",
+                  "{resolve_type generated dependency video_data_width format long minimum {} maximum {}} value 12} bitoffset {attribs {resolve_type generated dependency video_comp2_offset format long minimum {} maximum",
+                  "{}} value 24} integer {signed {attribs {resolve_type immediate dependency {} format bool minimum {} maximum {}} value true}}}}}}}}}}} TDATA_WIDTH 40",
+                  "}"
+                ]
+              }
+            }
+          }
+        },
+        "addressing": {
+          "memory_maps": {
+            "S_AXI_CPU_IN": {
+              "address_blocks": {
+                "Reg": {
+                  "base_address": "0x0000",
+                  "range": "64K",
+                  "width": "16",
+                  "usage": "register",
+                  "bank_blocks": {
+                    "reg0;/v_hdmi_rx/CPU_IN/reg0;xilinx.com:ip:v_hdmi_rx:3.0;/v_hdmi_rx;CPU_IN;NONE;NONE": {
+                      "base_address": "0x0000",
+                      "range": "64K",
+                      "width": "16",
+                      "usage": "register"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "v_hdmi_tx_ss_0": {
+        "vlnv": "xilinx.com:ip:v_hdmi_tx_ss:3.2",
+        "xci_name": "HDMI_SS_v_hdmi_tx_ss_0_0",
+        "xci_path": "ip\\HDMI_SS_v_hdmi_tx_ss_0_0\\HDMI_SS_v_hdmi_tx_ss_0_0.xci",
+        "inst_hier_path": "v_hdmi_tx_ss_0",
+        "parameters": {
+          "C_INCLUDE_LOW_RESO_VID": {
+            "value": "true"
+          },
+          "C_INCLUDE_YUV420_SUP": {
+            "value": "false"
+          },
+          "C_MAX_BITS_PER_COMPONENT": {
+            "value": "12"
+          }
+        },
+        "interface_ports": {
+          "LINK_DATA0_OUT": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0"
+          },
+          "LINK_DATA1_OUT": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0"
+          },
+          "LINK_DATA2_OUT": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0"
+          },
+          "DDC_OUT": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:iic:1.0",
+            "vlnv": "xilinx.com:interface:iic_rtl:1.0"
+          },
+          "S_AXI_CPU_IN": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:aximm:1.0",
+            "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+            "parameters": {
+              "ADDR_WIDTH": {
+                "value": "17"
+              },
+              "DATA_WIDTH": {
+                "value": "32"
+              },
+              "PROTOCOL": {
+                "value": "AXI4LITE"
+              }
+            },
+            "memory_map_ref": "S_AXI_CPU_IN"
+          },
+          "AUDIO_IN": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0"
+          },
+          "SB_STATUS_IN": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0"
+          },
+          "VIDEO_IN": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0"
+          }
+        },
+        "addressing": {
+          "memory_maps": {
+            "S_AXI_CPU_IN": {
+              "address_blocks": {
+                "Reg": {
+                  "base_address": "0x00000",
+                  "range": "128K",
+                  "width": "17",
+                  "usage": "register",
+                  "bank_blocks": {
+                    "reg0;/v_hdmi_tx/S_AXI/reg0;xilinx.com:ip:v_hdmi_tx:3.0;/v_hdmi_tx;S_AXI;NONE;NONE": {
+                      "base_address": "0x00000",
+                      "range": "64K",
+                      "width": "16",
+                      "usage": "register"
+                    },
+                    "reg1;/v_tc/ctrl/Reg;xilinx.com:ip:v_tc:6.2;/v_tc;ctrl;NONE;NONE": {
+                      "base_address": "0x10000",
+                      "range": "64K",
+                      "width": "16",
+                      "usage": "register"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "vid_phy_controller_0": {
+        "vlnv": "xilinx.com:ip:vid_phy_controller:2.2",
+        "xci_name": "HDMI_SS_vid_phy_controller_0_0",
+        "xci_path": "ip\\HDMI_SS_vid_phy_controller_0_0\\HDMI_SS_vid_phy_controller_0_0.xci",
+        "inst_hier_path": "vid_phy_controller_0",
+        "parameters": {
+          "CHANNEL_ENABLE": {
+            "value": "X0Y16 X0Y17 X0Y18"
+          },
+          "CHANNEL_SITE": {
+            "value": "X0Y16"
+          },
+          "C_FOR_UPGRADE_ARCHITECTURE": {
+            "value": "placeholder"
+          },
+          "C_FOR_UPGRADE_DEVICE": {
+            "value": "placeholder"
+          },
+          "C_FOR_UPGRADE_MAXOPTVOL": {
+            "value": "0.00"
+          },
+          "C_FOR_UPGRADE_PACKAGE": {
+            "value": "placeholder"
+          },
+          "C_FOR_UPGRADE_PART": {
+            "value": "placeholder"
+          },
+          "C_FOR_UPGRADE_REFVOL": {
+            "value": "0.00"
+          },
+          "C_FOR_UPGRADE_SPEEDGRADE": {
+            "value": "0"
+          },
+          "C_INPUT_PIXELS_PER_CLOCK": {
+            "value": "2"
+          },
+          "C_NIDRU": {
+            "value": "true"
+          },
+          "C_NIDRU_REFCLK_SEL": {
+            "value": "2"
+          },
+          "C_RX_REFCLK_SEL": {
+            "value": "0"
+          },
+          "C_Rx_Outclk_Buffer": {
+            "value": "bufg"
+          },
+          "C_Rx_Protocol": {
+            "value": "HDMI"
+          },
+          "C_TX_PLL_SELECTION": {
+            "value": "6"
+          },
+          "C_TX_REFCLK_SEL": {
+            "value": "1"
+          },
+          "C_Tx_Outclk_Buffer": {
+            "value": "bufg"
+          },
+          "C_Tx_Protocol": {
+            "value": "HDMI"
+          },
+          "C_Tx_Refclk_Fabric_Buffer": {
+            "value": "bufg"
+          },
+          "C_Tx_Tmds_Clk_Buffer": {
+            "value": "none"
+          },
+          "C_Use_Oddr_for_Tmds_Clkout": {
+            "value": "true"
+          },
+          "C_vid_phy_rx_axi4s_ch_INT_TDATA_WIDTH": {
+            "value": "20"
+          },
+          "C_vid_phy_rx_axi4s_ch_TDATA_WIDTH": {
+            "value": "20"
+          },
+          "C_vid_phy_rx_axi4s_ch_TUSER_WIDTH": {
+            "value": "1"
+          },
+          "C_vid_phy_tx_axi4s_ch_INT_TDATA_WIDTH": {
+            "value": "20"
+          },
+          "C_vid_phy_tx_axi4s_ch_TDATA_WIDTH": {
+            "value": "20"
+          },
+          "C_vid_phy_tx_axi4s_ch_TUSER_WIDTH": {
+            "value": "1"
+          },
+          "Rx_GT_Line_Rate": {
+            "value": "5.94"
+          },
+          "Rx_GT_Ref_Clock_Freq": {
+            "value": "297"
+          },
+          "Tx_GT_Line_Rate": {
+            "value": "5.94"
+          },
+          "Tx_GT_Ref_Clock_Freq": {
+            "value": "297"
+          }
+        },
+        "interface_ports": {
+          "vid_phy_axi4lite": {
+            "vlnv": "xilinx.com:interface:aximm_rtl:1.0",
+            "mode": "Slave",
+            "memory_map_ref": "vid_phy_axi4lite"
+          }
+        },
+        "addressing": {
+          "memory_maps": {
+            "vid_phy_axi4lite": {
+              "address_blocks": {
+                "Reg": {
+                  "base_address": "0",
+                  "range": "64K",
+                  "width": "16",
+                  "usage": "register"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "interface_nets": {
+      "AUDIO_IN_1": {
+        "interface_ports": [
+          "TX_AUDIO_IN",
+          "v_hdmi_tx_ss_0/AUDIO_IN"
+        ]
+      },
+      "VIDEO_IN_1": {
+        "interface_ports": [
+          "TX_VIDEO_IN",
+          "v_hdmi_tx_ss_0/VIDEO_IN"
+        ]
+      },
+      "microblaze_ss_IIC": {
+        "interface_ports": [
+          "IIC",
+          "microblaze_ss/IIC"
+        ]
+      },
+      "microblaze_ss_M02_AXI": {
+        "interface_ports": [
+          "v_hdmi_rx_ss_0/S_AXI_CPU_IN",
+          "microblaze_ss/M02_AXI"
+        ]
+      },
+      "microblaze_ss_M03_AXI": {
+        "interface_ports": [
+          "vid_phy_controller_0/vid_phy_axi4lite",
+          "microblaze_ss/M03_AXI"
+        ]
+      },
+      "microblaze_ss_M04_AXI": {
+        "interface_ports": [
+          "microblaze_ss/M04_AXI",
+          "v_hdmi_tx_ss_0/S_AXI_CPU_IN"
+        ]
+      },
+      "microblaze_ss_M05_AXI": {
+        "interface_ports": [
+          "M_AXI_REG_GRP",
+          "microblaze_ss/M05_AXI"
+        ]
+      },
+      "microblaze_ss_UART": {
+        "interface_ports": [
+          "dbg_uart",
+          "microblaze_ss/UART"
+        ]
+      },
+      "v_hdmi_rx_ss_0_AUDIO_OUT": {
+        "interface_ports": [
+          "RX_AUDIO_OUT",
+          "v_hdmi_rx_ss_0/AUDIO_OUT"
+        ]
+      },
+      "v_hdmi_rx_ss_0_DDC_OUT": {
+        "interface_ports": [
+          "RX_DDC",
+          "v_hdmi_rx_ss_0/DDC_OUT"
+        ]
+      },
+      "v_hdmi_rx_ss_0_VIDEO_OUT": {
+        "interface_ports": [
+          "RX_VIDEO_OUT",
+          "v_hdmi_rx_ss_0/VIDEO_OUT"
+        ]
+      },
+      "v_hdmi_tx_ss_0_DDC_OUT": {
+        "interface_ports": [
+          "TX_DDC",
+          "v_hdmi_tx_ss_0/DDC_OUT"
+        ]
+      },
+      "v_hdmi_tx_ss_0_LINK_DATA0_OUT": {
+        "interface_ports": [
+          "vid_phy_controller_0/vid_phy_tx_axi4s_ch0",
+          "v_hdmi_tx_ss_0/LINK_DATA0_OUT"
+        ]
+      },
+      "v_hdmi_tx_ss_0_LINK_DATA1_OUT": {
+        "interface_ports": [
+          "v_hdmi_tx_ss_0/LINK_DATA1_OUT",
+          "vid_phy_controller_0/vid_phy_tx_axi4s_ch1"
+        ]
+      },
+      "v_hdmi_tx_ss_0_LINK_DATA2_OUT": {
+        "interface_ports": [
+          "vid_phy_controller_0/vid_phy_tx_axi4s_ch2",
+          "v_hdmi_tx_ss_0/LINK_DATA2_OUT"
+        ]
+      },
+      "vid_phy_controller_0_vid_phy_rx_axi4s_ch0": {
+        "interface_ports": [
+          "v_hdmi_rx_ss_0/LINK_DATA0_IN",
+          "vid_phy_controller_0/vid_phy_rx_axi4s_ch0"
+        ]
+      },
+      "vid_phy_controller_0_vid_phy_rx_axi4s_ch1": {
+        "interface_ports": [
+          "v_hdmi_rx_ss_0/LINK_DATA1_IN",
+          "vid_phy_controller_0/vid_phy_rx_axi4s_ch1"
+        ]
+      },
+      "vid_phy_controller_0_vid_phy_rx_axi4s_ch2": {
+        "interface_ports": [
+          "v_hdmi_rx_ss_0/LINK_DATA2_IN",
+          "vid_phy_controller_0/vid_phy_rx_axi4s_ch2"
+        ]
+      },
+      "vid_phy_controller_0_vid_phy_status_sb_rx": {
+        "interface_ports": [
+          "v_hdmi_rx_ss_0/SB_STATUS_IN",
+          "vid_phy_controller_0/vid_phy_status_sb_rx"
+        ]
+      },
+      "vid_phy_controller_0_vid_phy_status_sb_tx": {
+        "interface_ports": [
+          "v_hdmi_tx_ss_0/SB_STATUS_IN",
+          "vid_phy_controller_0/vid_phy_status_sb_tx"
+        ]
+      }
+    },
+    "nets": {
+      "In0_1": {
+        "ports": [
+          "vid_phy_controller_0/irq",
+          "microblaze_ss/In0"
+        ]
+      },
+      "In1_1": {
+        "ports": [
+          "v_hdmi_tx_ss_0/irq",
+          "microblaze_ss/In1"
+        ]
+      },
+      "In3_1": {
+        "ports": [
+          "iREG_IRQ",
+          "microblaze_ss/In3"
+        ]
+      },
+      "Net": {
+        "ports": [
+          "microblaze_ss/oPERIPH_RST",
+          "oSI5324_RST_N",
+          "v_hdmi_rx_ss_0/s_axi_cpu_aresetn",
+          "v_hdmi_tx_ss_0/s_axi_cpu_aresetn",
+          "vid_phy_controller_0/vid_phy_sb_aresetn",
+          "vid_phy_controller_0/vid_phy_axi4lite_aresetn"
+        ]
+      },
+      "acr_cts_1": {
+        "ports": [
+          "acr_cts",
+          "v_hdmi_tx_ss_0/acr_cts"
+        ]
+      },
+      "acr_n_1": {
+        "ports": [
+          "acr_n",
+          "v_hdmi_tx_ss_0/acr_n"
+        ]
+      },
+      "acr_valid_1": {
+        "ports": [
+          "acr_valid",
+          "v_hdmi_tx_ss_0/acr_valid"
+        ]
+      },
+      "cable_detect_1": {
+        "ports": [
+          "iCABLE_DET",
+          "v_hdmi_rx_ss_0/cable_detect"
+        ]
+      },
+      "clk_in_n_1": {
+        "ports": [
+          "iDRU_CLK_IN_N",
+          "gtnorthrefclk_buf/clk_in_n"
+        ]
+      },
+      "dcm_locked_1": {
+        "ports": [
+          "iDCM_LOCKED",
+          "microblaze_ss/iDCM_LOCKED"
+        ]
+      },
+      "fid_1": {
+        "ports": [
+          "iTX_FID",
+          "v_hdmi_tx_ss_0/fid"
+        ]
+      },
+      "gtnorthrefclk_buf_dru_gt_o": {
+        "ports": [
+          "gtnorthrefclk_buf/dru_gt_o",
+          "vid_phy_controller_0/gtnorthrefclk0_in"
+        ]
+      },
+      "gtnorthrefclk_buf_dru_gt_odiv2": {
+        "ports": [
+          "gtnorthrefclk_buf/dru_gt_odiv2",
+          "vid_phy_controller_0/gtnorthrefclk0_odiv2_in"
+        ]
+      },
+      "hpd_1_1": {
+        "ports": [
+          "iTX_HPD",
+          "v_hdmi_tx_ss_0/hpd"
+        ]
+      },
+      "iCLK_IN_1": {
+        "ports": [
+          "iCLK_IN",
+          "microblaze_ss/Clk"
+        ]
+      },
+      "iCPU_RST_1": {
+        "ports": [
+          "iCPU_RST",
+          "microblaze_ss/iCPU_RST"
+        ]
+      },
+      "iDRU_CLK_IN_1": {
+        "ports": [
+          "iDRU_CLK_IN_P",
+          "gtnorthrefclk_buf/clk_in_p"
+        ]
+      },
+      "iRX_MGTREFCLK0_N_1": {
+        "ports": [
+          "iRX_MGTREFCLK0_N",
+          "vid_phy_controller_0/mgtrefclk0_pad_n_in"
+        ]
+      },
+      "iRX_MGTREFCLK0_P_1": {
+        "ports": [
+          "iRX_MGTREFCLK0_P",
+          "vid_phy_controller_0/mgtrefclk0_pad_p_in"
+        ]
+      },
+      "iTX_MGTREFCLK1_N_1": {
+        "ports": [
+          "iTX_MGTREFCLK1_N",
+          "vid_phy_controller_0/mgtrefclk1_pad_n_in"
+        ]
+      },
+      "iTX_MGTREFCLK1_P_1": {
+        "ports": [
+          "iTX_MGTREFCLK1_P",
+          "vid_phy_controller_0/mgtrefclk1_pad_p_in"
+        ]
+      },
+      "iTX_REGCLK_RDY": {
+        "ports": [
+          "iTX_REFCLK_RDY",
+          "vid_phy_controller_0/tx_refclk_rdy"
+        ]
+      },
+      "microblaze_ss_clk_out1": {
+        "ports": [
+          "microblaze_ss/oAXI_CLK_OUT",
+          "oAXI_CLK_OUT",
+          "v_hdmi_rx_ss_0/s_axi_cpu_aclk",
+          "v_hdmi_tx_ss_0/s_axi_cpu_aclk",
+          "vid_phy_controller_0/vid_phy_sb_aclk",
+          "vid_phy_controller_0/vid_phy_axi4lite_aclk",
+          "vid_phy_controller_0/drpclk"
+        ]
+      },
+      "phy_rxn_in_1": {
+        "ports": [
+          "iRX_TMDS_IN_N",
+          "vid_phy_controller_0/phy_rxn_in"
+        ]
+      },
+      "phy_rxp_in_1": {
+        "ports": [
+          "iRX_TMDS_IN_P",
+          "vid_phy_controller_0/phy_rxp_in"
+        ]
+      },
+      "s_axis_audio_aclk_1": {
+        "ports": [
+          "iTX_AUDIO_AXIS_CLK",
+          "v_hdmi_tx_ss_0/s_axis_audio_aclk"
+        ]
+      },
+      "s_axis_audio_aclk_2": {
+        "ports": [
+          "iRX_AUDIO_AXIS_CLK",
+          "v_hdmi_rx_ss_0/s_axis_audio_aclk"
+        ]
+      },
+      "s_axis_audio_aresetn_1": {
+        "ports": [
+          "iTX_AUDIO_AXIS_RSTN",
+          "v_hdmi_tx_ss_0/s_axis_audio_aresetn"
+        ]
+      },
+      "s_axis_audio_aresetn_2": {
+        "ports": [
+          "iRX_AUDIO_AXIS_RSTN",
+          "v_hdmi_rx_ss_0/s_axis_audio_aresetn"
+        ]
+      },
+      "s_axis_video_aclk_1": {
+        "ports": [
+          "iTX_VID_AXIS_CLK",
+          "v_hdmi_tx_ss_0/s_axis_video_aclk"
+        ]
+      },
+      "s_axis_video_aclk_2": {
+        "ports": [
+          "iRX_VID_AXIS_CLK",
+          "v_hdmi_rx_ss_0/s_axis_video_aclk"
+        ]
+      },
+      "s_axis_video_aresetn_1": {
+        "ports": [
+          "iRX_VID_RST_N",
+          "v_hdmi_rx_ss_0/s_axis_video_aresetn"
+        ]
+      },
+      "s_axis_video_aresetn_2": {
+        "ports": [
+          "iTX_VID_RST_N",
+          "v_hdmi_tx_ss_0/s_axis_video_aresetn"
+        ]
+      },
+      "v_hdmi_rx_ss_0_fid": {
+        "ports": [
+          "v_hdmi_rx_ss_0/fid",
+          "oRX_FID"
+        ]
+      },
+      "v_hdmi_rx_ss_0_hpd": {
+        "ports": [
+          "v_hdmi_rx_ss_0/hpd",
+          "oRX_HPD_OUT"
+        ]
+      },
+      "v_hdmi_rx_ss_0_irq": {
+        "ports": [
+          "v_hdmi_rx_ss_0/irq",
+          "microblaze_ss/In2"
+        ]
+      },
+      "v_hdmi_tx_ss_0_locked": {
+        "ports": [
+          "v_hdmi_tx_ss_0/locked",
+          "oTX_SS_LOCKED"
+        ]
+      },
+      "vid_phy_controller_0_phy_txn_out": {
+        "ports": [
+          "vid_phy_controller_0/phy_txn_out",
+          "oTX_TMDS_OUT_N"
+        ]
+      },
+      "vid_phy_controller_0_phy_txp_out": {
+        "ports": [
+          "vid_phy_controller_0/phy_txp_out",
+          "oTX_TMDS_OUT_P"
+        ]
+      },
+      "vid_phy_controller_0_rx_tmds_clk": {
+        "ports": [
+          "vid_phy_controller_0/rx_tmds_clk",
+          "oRX_TMDS_CLK"
+        ]
+      },
+      "vid_phy_controller_0_rx_tmds_clk_n": {
+        "ports": [
+          "vid_phy_controller_0/rx_tmds_clk_n",
+          "oRX_TMDS_CLK_N"
+        ]
+      },
+      "vid_phy_controller_0_rx_tmds_clk_p": {
+        "ports": [
+          "vid_phy_controller_0/rx_tmds_clk_p",
+          "oRX_TMDS_CLK_P"
+        ]
+      },
+      "vid_phy_controller_0_rx_video_clk": {
+        "ports": [
+          "vid_phy_controller_0/rx_video_clk",
+          "oRX_VIDEO_CLK",
+          "v_hdmi_rx_ss_0/video_clk"
+        ]
+      },
+      "vid_phy_controller_0_rxoutclk": {
+        "ports": [
+          "vid_phy_controller_0/rxoutclk",
+          "v_hdmi_rx_ss_0/link_clk",
+          "vid_phy_controller_0/vid_phy_rx_axi4s_aclk"
+        ]
+      },
+      "vid_phy_controller_0_tx_tmds_clk": {
+        "ports": [
+          "vid_phy_controller_0/tx_tmds_clk",
+          "oTX_TMDS_CLK"
+        ]
+      },
+      "vid_phy_controller_0_tx_tmds_clk_n": {
+        "ports": [
+          "vid_phy_controller_0/tx_tmds_clk_n",
+          "oTX_TMDS_CLK_N"
+        ]
+      },
+      "vid_phy_controller_0_tx_tmds_clk_p": {
+        "ports": [
+          "vid_phy_controller_0/tx_tmds_clk_p",
+          "oTX_TMDS_CLK_P"
+        ]
+      },
+      "vid_phy_controller_0_tx_video_clk": {
+        "ports": [
+          "vid_phy_controller_0/tx_video_clk",
+          "oTX_VIDEO_CLK",
+          "v_hdmi_tx_ss_0/video_clk"
+        ]
+      },
+      "vid_phy_controller_0_txoutclk": {
+        "ports": [
+          "vid_phy_controller_0/txoutclk",
+          "v_hdmi_tx_ss_0/link_clk",
+          "vid_phy_controller_0/vid_phy_tx_axi4s_aclk"
+        ]
+      }
+    },
+    "addressing": {
+      "/": {
+        "memory_maps": {
+          "M_AXI_REG_GRP": {
+            "address_blocks": {
+              "Reg": {
+                "base_address": "0",
+                "range": "64K",
+                "width": "16",
+                "usage": "register"
+              }
+            }
+          }
+        }
+      },
+      "/microblaze_ss/microblaze_0": {
+        "address_spaces": {
+          "Data": {
+            "segments": {
+              "SEG_M_AXI_REG_GRP_Reg": {
+                "address_block": "/M_AXI_REG_GRP/Reg",
+                "offset": "0x40A00000",
+                "range": "64K"
+              },
+              "SEG_axi_iic_0_Reg": {
+                "address_block": "/microblaze_ss/axi_iic_0/S_AXI/Reg",
+                "offset": "0x40800000",
+                "range": "64K"
+              },
+              "SEG_axi_uartlite_0_Reg": {
+                "address_block": "/microblaze_ss/axi_uartlite_0/S_AXI/Reg",
+                "offset": "0x40600000",
+                "range": "64K"
+              },
+              "SEG_dlmb_bram_if_cntlr_Mem": {
+                "address_block": "/microblaze_ss/microblaze_0_local_memory/dlmb_bram_if_cntlr/SLMB/Mem",
+                "offset": "0x00000000",
+                "range": "256K",
+                "offset_high_param": "C_HIGHADDR"
+              },
+              "SEG_mdm_0_Reg": {
+                "address_block": "/microblaze_ss/mdm_0/S_AXI/Reg",
+                "offset": "0x41400000",
+                "range": "4K"
+              },
+              "SEG_microblaze_0_axi_intc_Reg": {
+                "address_block": "/microblaze_ss/microblaze_0_axi_intc/S_AXI/Reg",
+                "offset": "0x41200000",
+                "range": "64K"
+              },
+              "SEG_v_hdmi_rx_ss_0_Reg": {
+                "address_block": "/v_hdmi_rx_ss_0/S_AXI_CPU_IN/Reg",
+                "offset": "0x44B00000",
+                "range": "256K"
+              },
+              "SEG_v_hdmi_tx_ss_0_Reg": {
+                "address_block": "/v_hdmi_tx_ss_0/S_AXI_CPU_IN/Reg",
+                "offset": "0x44C00000",
+                "range": "256K"
+              },
+              "SEG_vid_phy_controller_0_Reg": {
+                "address_block": "/vid_phy_controller_0/vid_phy_axi4lite/Reg",
+                "offset": "0x44A00000",
+                "range": "64K"
+              }
+            }
+          },
+          "Instruction": {
+            "segments": {
+              "SEG_ilmb_bram_if_cntlr_Mem": {
+                "address_block": "/microblaze_ss/microblaze_0_local_memory/ilmb_bram_if_cntlr/SLMB/Mem",
+                "offset": "0x00000000",
+                "range": "256K",
+                "offset_high_param": "C_HIGHADDR"
+              }
+            }
+          }
+        }
+      }
+    },
+    "elf_association": {
+      "file": {
+        "name": "G:/RB8S_MAX/rb8s_hdmi20/vivado/hdmi20_app.elf",
+        "type": "ELF",
+        "checksum": "3650477112",
+        "IsVisible": "1",
+        "ScopedToRef": "HDMI_SS",
+        "ScopedToCell": [
+          "microblaze_ss/microblaze_0"
+        ],
+        "UsedIn": [
+          "implementation"
+        ]
+      }
+    }
+  }
+}

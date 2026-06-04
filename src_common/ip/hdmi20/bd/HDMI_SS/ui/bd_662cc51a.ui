@@ -1,0 +1,59 @@
+{
+   guistr: "# # String gsaved with Nlview 6.6.5b  2016-09-06 bk=1.3687 VDI=39 GEI=35 GUI=JA:1.6
+#  -string -flagsOSRD
+preplace port iDCM_LOCKED -pg 1 -y 120 -defaultsOSRD
+preplace port iCPU_RST -pg 1 -y 60 -defaultsOSRD
+preplace port UART -pg 1 -y 830 -defaultsOSRD
+preplace port Clk -pg 1 -y 240 -defaultsOSRD
+preplace port M04_AXI -pg 1 -y 470 -defaultsOSRD
+preplace port M03_AXI -pg 1 -y 630 -defaultsOSRD
+preplace port IIC -pg 1 -y 540 -defaultsOSRD
+preplace port oAXI_CLK_OUT -pg 1 -y 450 -defaultsOSRD
+preplace port M05_AXI -pg 1 -y 700 -defaultsOSRD
+preplace port M02_AXI -pg 1 -y 490 -defaultsOSRD
+preplace portBus In0 -pg 1 -y 410 -defaultsOSRD
+preplace portBus In1 -pg 1 -y 430 -defaultsOSRD
+preplace portBus In2 -pg 1 -y 450 -defaultsOSRD
+preplace portBus In3 -pg 1 -y 470 -defaultsOSRD
+preplace portBus oPERIPH_RST -pg 1 -y 320 -defaultsOSRD
+preplace inst axi_iic_0 -pg 1 -lvl 7 -y 560 -defaultsOSRD
+preplace inst microblaze_0_axi_periph -pg 1 -lvl 6 -y 590 -defaultsOSRD
+preplace inst proc_sys_reset_0 -pg 1 -lvl 4 -y 80 -defaultsOSRD
+preplace inst microblaze_0_xlconcat -pg 1 -lvl 3 -y 440 -defaultsOSRD
+preplace inst mdm_0 -pg 1 -lvl 4 -y 240 -defaultsOSRD
+preplace inst microblaze_0_axi_intc -pg 1 -lvl 4 -y 430 -defaultsOSRD
+preplace inst axi_uartlite_0 -pg 1 -lvl 7 -y 840 -defaultsOSRD
+preplace inst microblaze_0 -pg 1 -lvl 5 -y 230 -defaultsOSRD
+preplace inst microblaze_0_local_memory -pg 1 -lvl 6 -y 240 -defaultsOSRD
+preplace netloc Conn1 1 7 1 NJ
+preplace netloc In2_1 1 0 3 NJ 450 NJ 450 N
+preplace netloc Conn2 1 6 2 1450J 470 NJ
+preplace netloc SYS_Rst_1 1 0 4 NJ 60 NJ 60 NJ 60 NJ
+preplace netloc Conn3 1 6 2 1410J 490 NJ
+preplace netloc mdm_0_Debug_SYS_Rst 1 3 2 280 -40 650
+preplace netloc microblaze_0_intr 1 3 1 N
+preplace netloc Conn4 1 6 2 1410J 630 NJ
+preplace netloc microblaze_0_Clk 1 0 8 -130 530 NJ 530 NJ 530 270 530 690 530 1140 330 1430 450 NJ
+preplace netloc Conn5 1 7 1 NJ
+preplace netloc microblaze_0_axi_periph_M06_AXI 1 3 4 290 -20 NJ -20 NJ -20 1400
+preplace netloc microblaze_0_intc_axi 1 3 4 300 -10 NJ -10 NJ -10 1390
+preplace netloc microblaze_0_interrupt 1 4 1 680
+preplace netloc dcm_locked_1 1 0 4 NJ 120 NJ 120 NJ 120 NJ
+preplace netloc proc_sys_reset_0_bus_struct_reset 1 4 2 NJ 60 1150
+preplace netloc proc_sys_reset_0_mb_reset 1 3 2 320 330 660
+preplace netloc ARESETN_1 1 3 5 310 320 670 320 1130 320 1440 320 NJ
+preplace netloc microblaze_0_ilmb_1 1 5 1 N
+preplace netloc In0_1 1 0 3 NJ 410 NJ 410 N
+preplace netloc microblaze_0_axi_periph_M05_AXI 1 6 2 1420 700 NJ
+preplace netloc microblaze_0_axi_dp 1 5 1 1110
+preplace netloc proc_sys_reset_0_interconnect_aresetn 1 4 2 NJ 100 1120
+preplace netloc In3_1 1 0 3 NJ 470 NJ 470 N
+preplace netloc microblaze_0_axi_periph_M01_AXI 1 6 1 N
+preplace netloc microblaze_0_axi_periph_M07_AXI 1 6 1 1390
+preplace netloc mdm_0_MBDEBUG_0 1 4 1 N
+preplace netloc microblaze_0_dlmb_1 1 5 1 N
+preplace netloc In1_1 1 0 3 NJ 430 NJ 430 N
+levelinfo -pg 1 -150 -110 -10 170 490 900 1270 1570 1720 -top -50 -bot 1600
+",
+}
+0

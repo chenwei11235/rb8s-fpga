@@ -1,0 +1,65 @@
+# Host driver/SDK — published separately (rb8s-host)
+/host/
+
+# Legacy SVN metadata (do not publish)
+.svn/
+
+# Excel lock files
+~$*
+
+# Local test sequences and media
+/seq/
+*.bmp
+*.raw
+*.mp4
+loopback*
+merged_test.mp4
+out_from_*.mp4
+test_one.mp4
+
+# Third-party tool bundles (not source)
+**/ffmpeg*/
+**/ffmpeg.exe
+**/ffplay.exe
+**/ffprobe.exe
+*.zip
+
+# Vivado / Vitis generated and build artifacts
+**/.Xil/
+**/*.cache/
+**/*.hw/
+**/*.ip_user_files/
+**/*.runs/
+**/*.sim/
+**/*.gen/
+**/*.sdk/
+*.jou
+*.log
+*.pb
+*.wdb
+*.bit
+*.mcs
+*.hex
+*.prm
+*.elf
+*.dcp
+*.vdi
+*.ltx
+*.backup.jou
+*.backup.log
+ip_upgrade.log
+
+# Release / bitstream packaging
+**/bld_results/
+**/files_generation/
+*.pkg
+
+# IDE / OS
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+
+# Git bundle fallback
+*.bundle
