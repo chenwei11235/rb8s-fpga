@@ -37,6 +37,14 @@ Host github.com
     }
 }
 
+function Get-GitSshOver443Command {
+    $emptyCfg = Join-Path $env:TEMP "rb8s_fpga_ssh_empty_config"
+    if (-not (Test-Path $emptyCfg)) {
+        Set-Content -Path $emptyCfg -Value "" -NoNewline
+    }
+    return "ssh -F `"$emptyCfg`" -o HostName=ssh.github.com -o Port=443 -o User=git -o StrictHostKeyChecking=accept-new"
+}
+
 if (-not (Get-Command gh -ErrorAction SilentlyContinue)) {
     throw "Install GitHub CLI: https://cli.github.com/"
 }
@@ -105,6 +113,7 @@ Excludes Vivado generated dirs, bitstreams, host SDK (rb8s-host), and test media
 
 Write-Host "Pushing to $sshUrl ..." -ForegroundColor Cyan
 git branch -M main 2>$null | Out-Null
+$env:GIT_SSH_COMMAND = Get-GitSshOver443Command
 git push -u origin main 2>&1 | ForEach-Object { Write-Host $_ }
 if ($LASTEXITCODE -ne 0) {
     $bundlePath = Join-Path $Root "rb8s-fpga.bundle"
